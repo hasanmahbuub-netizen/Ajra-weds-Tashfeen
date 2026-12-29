@@ -41,7 +41,7 @@ def cord(name,P,r,m):
     for a,p in zip(s.points,P): a.co=(*p,1)
     o=bpy.data.objects.new(name,cu); cu.materials.append(m); sc.collection.objects.link(o); return o
 def classroom():
-    doll('SPIDER',(.75,.0,.47),.25,scale=1.15); doll('KITTY',(-.75,.0,.47),-.2,scale=1.15); ball((.42,-.62,.11))
+    doll('SPIDER',(1.46,-.08,.47),.25,scale=1.15); doll('KITTY',(-.75,.0,.47),-.2,scale=1.15); ball((.42,-.62,.11))
 def bridge_prints():
     """Prints clipped to two cords along the glass, with small lights."""
     dark=mat('cordm',(.16,.1,.06)); clip=mat('clip',(.62,.4,.2),rough=.7); lamp=mat('fairy',(1,.75,.4),emit=9); R=random.Random(3); n=0

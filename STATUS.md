@@ -24,7 +24,7 @@ The painted Ajra opens her diary (video), and the picture blends into the real d
 | Tests, run in `campus/site` | `node tests/hands.mjs 1440x810` (every gesture, keyboard, ending), `tests/leads.mjs 1440x810 0 60` (what it does alone), `tests/scenes.mjs 1440x810 3@2,5` (pictures in `shots/`), `tests/touch.mjs` (fingers on a phone), `tests/speed.mjs 1440x810 4` (pictures per second), `tests/music.mjs 4` (which piece plays), `tests/prints.mjs falgun` (cuts the small print of a world again) |
 
 ## Make a film again
-- **A Blender place:** standing points in `render/specs/<place>_way.json`, `render/way.sh` renders them one at a time (finished pictures are skipped), `python3 render/pack.py <place>` puts them in the site.
+- **A Blender place:** standing points in `render/specs/<place>_way.json`, `render/way.sh` renders them one at a time (finished pictures are skipped), `python3 render/pack.py <place>` puts them in the site. The classroom: `./turn.sh big ./pano.sh classroom_doll 1536 32 --engine CYCLES` (about an hour; without Cycles the room comes out dark and grey).
 - **Remotion:** `campus/motion`, `./render.sh Slides`.
 - **Words or drawings on a page:** `campus/diary/pages.mjs`, then in `campus/diary`: `node pages.mjs 7R && python3 paper.py 7R`.
 - **A photograph on a page:** number in `site/diary/book.js` and `campus/diary/prints.py`.

@@ -12,7 +12,7 @@ def between(old, order, new, counts):   # an old point, then the new ones up to 
     return L
 PLACES = dict(audi=[(OLD + 'audi', k) for k in range(2, 16)], plaza_morning=[(OLD + 'plaza_morning', k) for k in (6, 5, 4, 3, 2, 1)], plaza_evening=[(OLD + 'plaza_evening', k) for k in range(14, 5, -1)],
     canteen=[(NEW + 'canteen_way', k) for k in range(1, 17)], plaza_falgun=between('plaza_falgun', range(1, 8), 'plaza_falgun_way', [1] * 6), plaza_boishakh=[(NEW + 'plaza_boishakh_way', k) for k in range(1, 9)],
-    classroom=between('classroom', (7, 6, 5, 4, 3, 2), 'classroom_way', (3, 2, 2, 3, 3)))
+    classroom=[(NEW + 'classroom_doll', k) for k in range(1, 20)])
 def one(a):
     d, k, out, n = a; k, n = f'{k:02d}', f'{n:02d}'
     for f in ('px', 'nx', 'py', 'ny', 'pz', 'nz'):
