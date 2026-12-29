@@ -17,5 +17,6 @@ for p in sorted(used):
         if p == 'scenes.js': t = t.replace('campus.html', 'campus').replace('expo.html', 'expo').replace('place.html', 'place')
         open(f'{T}/{q}', 'w').write(t)
     else: shutil.copyfile(f'{S}/{p}', f'{T}/{q}')
+shutil.copyfile(H + '/_headers', T + '/_headers')
 shutil.rmtree(O, ignore_errors=True); os.rename(T, O); size = [os.path.getsize(os.path.join(r, f)) for r, _, F in os.walk(O) for f in F]
 print(len(size), 'files', round(sum(size) / 1e6), 'MB, largest', round(max(size) / 1048576, 1), 'MiB (at most 25), photographs', len(glob.glob(O + '/photos/*[0-9].jpg')))

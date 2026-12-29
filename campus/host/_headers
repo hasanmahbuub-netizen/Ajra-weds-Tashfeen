@@ -1,0 +1,10 @@
+/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+/photos/*
+  Cache-Control: public, max-age=604800
+/places/*
+  Cache-Control: public, max-age=604800
+/air/*
+  Cache-Control: public, max-age=604800

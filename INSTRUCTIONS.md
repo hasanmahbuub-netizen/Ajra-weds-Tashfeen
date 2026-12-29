@@ -44,7 +44,7 @@ Ajra and Tashfeen are Anik's best friends. They met as undergraduates at North S
 - Never upload a picture of anyone. This includes Gemini and Google Flow: they may only be used for things without real people in them.
 
 ## Where it lives
-- On this Mac, at http://localhost:4321. Not an artifact, not Cloudflare, nothing public.
+- On this Mac at http://localhost:4321, and since 29 Dec online at https://ajra-weds-tashfeen.pages.dev, without a password for now (Anik's decision, replaces "nothing public").
 
 ## Quality
 - It must not look AI-made. Look at your own work in screenshots, find what is wrong, fix it, and look again before you show Anik.
