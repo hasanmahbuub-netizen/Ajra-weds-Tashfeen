@@ -32,17 +32,18 @@ The painted Ajra opens her diary (video), and the picture blends into the real d
 ## Sections
 | Section | Who |
 |---|---|
-| **Third plan: the worlds (`PLAN.md`)** | **Approved by Anik 29 Dec. Taken by the storyboard session, in progress:** the worlds go into `campus/site`, Blender fixes run (`render/specs/*_way.json`), music for every section, handwritten captions. Please keep out of `campus/site`, `campus/render`, `campus/diary` until this line says finished |
+| Third plan: the worlds (`PLAN.md`) | finished 29 Dec, all 13 pages in `campus/site`, music and handwritten words in. Free |
 | Second-version renders (`campus/render/v2`) | stopped 29 Dec 15:35, not to be continued. Finished pictures stay in `render/out/v2` |
 
 ## Checked and not checked
 - Chrome at 1440x810 and 390x844: every drawing by hand, every world and back in every way, keyboard, Pause, a turned screen, closing, opening again. Swipe and pinch on an imitated phone. Pictures looked at on 820x1180 too, three pages tried at 1024x768.
-- Diving in and out, the leading and the pages work. **The worlds inside (campus, classroom, gallery, Falgun, Boishakh, night) are stand-ins and rejected by Anik; `PLAN.md` replaces them.**
-- **Not checked:** a real phone, Safari on this version (its test connection did not answer). **Nobody has listened to the sound.**
+- All 13 pages, by hand and by themselves, on 1440x810 and 390x844: tests all good, 60 pictures a second in every live world (this Mac; the phone is imitated).
+- **Not checked:** a real phone, Safari. **Nobody has listened to the music**, only its loudness, loop and key are measured.
+- **Known:** edges of chairs, benches and tables look rough for a moment while the camera moves, most on a phone. The classroom has only the two of them: the friends' figures are of the rejected realistic kind.
 
 ## Git and hosting
-- Git is set up in this folder, **nothing is committed or pushed**. Anik's repo `hasanmahbuub-netizen/Ajra-weds-Tashfeen` is public; do not push the photographs before it is private. Three files over 100 MB stand in pieces (`git-big.sh`).
-- `campus/host`: a slim copy for Cloudflare Pages behind a password, not finished. `walk.mjs` records what a visit needs, `build.py` makes the copy, `try.mjs` serves it on this Mac. Nothing is uploaded.
+- Git: `origin` is Anik's `hasanmahbuub-netizen/Ajra-weds-Tashfeen`. It is **public**; Anik was told and wants it pushed so. Push in parts of less than 2 GB. Three files over 100 MB stand in pieces: `./git-big.sh join` after a clone, `split` before a commit.
+- Hosting: `campus/host/site` with `campus/host/functions` is the copy for Cloudflare Pages behind a password (secret `PASSWORD` of the project, at least 8 letters, never in a file). After a change in `campus/site`: `python3 build.py`; if other photographs are used, first `node walk.mjs` on both sizes. `node gate.mjs` tests the gate. **Nothing is uploaded there; ask Anik before.**
 
 ## Other folders
 `campus/render` the Blender sets, `campus/motion` Remotion, `campus/characters` the 3D pair, `campus/originals` the original pictures. `earlier versions/first diary version` has the diary with red buttons and stick figures, `earlier versions/scenes lying on the paper` the code from before diving in, `earlier versions/before the diary` the scrolling page and the walk. `WhatsApp Pictures/` is read only. The PDFs are the wedding magazine, separate work.

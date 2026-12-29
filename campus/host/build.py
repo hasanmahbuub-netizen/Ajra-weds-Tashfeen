@@ -7,6 +7,7 @@ for p in list(used):                                                    # a phot
     if m: used |= {q for q in (f'photos/{m[1]}.jpg', f'photos/{m[1]}_s.jpg') if os.path.isfile(f'{S}/{q}')}
 for d, ext in (('air', ('.m4a', '.json')), ('diary', ('.jpg', '.webp', '.png', '.json', '.js')), ('places', ('.jpg', '.bin', '.json')), ('worlds', ('.js', '.json', '.glb', '.jpg', '.html'))):
     for r, _, F in os.walk(f'{S}/{d}'): used |= {os.path.relpath(f'{r}/{f}', S) for f in F if f.endswith(ext)}
+used |= {f for f in os.listdir(S) if f.endswith(('.js', '.css', '.svg'))}                # sound.js, for one, is only asked for at the first touch
 used |= {'film/everybody.mp4', 'film/everybody-tall.mp4', 'film/rain.mp4', 'film/opening.mp4', 'film/closing.mp4'}
 if os.path.isdir(T): shutil.rmtree(T)
 for p in sorted(used):
