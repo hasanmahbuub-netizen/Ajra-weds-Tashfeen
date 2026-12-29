@@ -42,6 +42,7 @@ The painted Ajra opens her diary (video), and the picture blends into the real d
 - **Known:** edges of chairs, benches and tables look rough for a moment while the camera moves, most on a phone. The classroom has only the two of them: the friends' figures are of the rejected realistic kind.
 
 ## Git and hosting
+- Online, browsers keep `places/` for a week; `host/build.py` gives a place a new address (`?v=`) when its pictures change. Everything else is asked for anew at every visit.
 - Git: `origin` is Anik's `hasanmahbuub-netizen/Ajra-weds-Tashfeen`. It is **public**; Anik was told and wants it pushed so. Push in parts of less than 2 GB. Three files over 100 MB stand in pieces: `./git-big.sh join` after a clone, `split` before a commit.
 - **Online: https://ajra-weds-tashfeen.pages.dev** (Anik's Cloudflare account, Pages project `ajra-weds-tashfeen`), since 29 Dec, open for everybody with the link: Anik wants no password now. Search engines are asked not to list it. After a change in `campus/site`: `campus/host/online.sh` (if other photographs are used, first `node walk.mjs` on both sizes). With a password again: set the secret `PASSWORD` of the project, then `online.sh locked`; `node gate.mjs` tests that gate here. `node live.mjs 1440x810 0,1,2` tries the site as it is online.
 

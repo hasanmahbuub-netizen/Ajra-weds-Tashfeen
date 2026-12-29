@@ -49,7 +49,7 @@ const bend = (buf, dw, dh, at, most) => new Promise((done) => { asked.set(++turn
 export class Place {
   constructor(id) { this.id = id; this.nodes = new Map(); this.low = new Map(); }
   async open() {
-    this.data ??= await (await fetch(`../places/${this.id}/place.json`)).json();
+    this.data ??= await (await fetch(`../places/${this.id}/place.json?v=${STAMPS[this.id]}`)).json();
     this.at = this.data.points.map(V);
     return this;
   }
@@ -63,7 +63,7 @@ export class Place {
   }
   async fill(N) {
     const id = String(N.n).padStart(2, '0'), base = `../places/${this.id}/${id}_`;
-    const [buf, ...im] = await Promise.all([fetch(base + 'depth.bin').then((r) => r.arrayBuffer()), ...FACES.map((f) => load(`${base}${f}.jpg`, N.low ? 384 : small.resizeWidth ?? 4096))]);
+    const [buf, ...im] = await Promise.all([fetch(base + 'depth.bin?v=' + STAMPS[this.id]).then((r) => r.arrayBuffer()), ...FACES.map((f) => load(`${base}${f}.jpg?v=${STAMPS[this.id]}`, N.low ? 384 : small.resizeWidth ?? 4096))]);
     const { D, P, C, dw, dh } = await bend(buf, this.data.dw, this.data.dh, N.pos.toArray(), N.low ? 320 : small.resizeWidth ? 640 : 4096), W = dw + 1; N.depth = D; N.dw = dw; N.dh = dh;
     const index = (this.index ??= {}); if (!index[dw]) {   // the same for every point of a place
       const I = new Uint32Array(dw * (dh - 1) * 6); let q = 0;
@@ -166,3 +166,5 @@ export class Eye {
     if (this.front.children.length) { g.clearDepth(); g.render(this.front, this.cam); }
   }
 }
+
+const STAMPS = {"audi": "86bbfe94", "canteen": "aadbb331", "classroom": "754887e8", "plaza_boishakh": "5b4761b2", "plaza_evening": "a37301ad", "plaza_falgun": "f2ac90ac", "plaza_morning": "23b361dd"};
