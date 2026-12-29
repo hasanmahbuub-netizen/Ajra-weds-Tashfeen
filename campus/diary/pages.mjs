@@ -54,7 +54,7 @@ const pages = {
   '1R': right('The campus', 'Tall walls, long roofs,', 'and steps to sit on.'),
   '2L': two(.5, 4.7, 'two', 'thumbs', ink, 3) + word(.8, 3.12, .44, 'best behaviour', ink, -2),
   '2R': right('Classroom', 'Two chairs side by side.', 'Theirs are in the middle.'),
-  '3L': two(3.62, 1.4, 'leaning', 'in') + two(.42, 4.6, 'a spider', 'each', pink, 2) + at(.95, 5.75, .7, 12, spider),
+  '3L': word(3.62, 1.55, .5, 'wait...', ink, -3) + word(.4, 4.3, .4, 'you’re', pink, -2) + word(.36, 4.76, .4, 'Spider-Man', pink, -2) + word(.46, 5.22, .4, 'too?', pink, -2) + at(1.35, 5.62, .7, 12, spider),
   '3R': right('Tea', 'Small glasses,', 'long tables.', at(4.1, 1.5, .8, 4, cup)),
   '4L': two(3.62, 1.35, 'hold', 'still') + at(4.12, 2.75, .95, 9, tie) + two(.55, 5.0, 'no tie', 'here', ink, 3),
   '4R': right('Presentation', 'The slides are ready.', 'The lights can go off.'),

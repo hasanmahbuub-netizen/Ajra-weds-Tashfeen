@@ -10,7 +10,7 @@ img, video, svg { display: block; } button { font: inherit; color: inherit; back
 /* inside a picture */
 .live { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; z-index: 69; visibility: hidden; pointer-events: none; }
 #world { position: fixed; inset: 0; z-index: 70; touch-action: none; user-select: none; -webkit-user-select: none; overscroll-behavior: none; } #world canvas { width: 100%; height: 100%; display: block; outline: 0; }
-body:has(#world.seen) .leave { animation: ways 2.6s ease-in-out infinite; } @keyframes ways { 50% { background: rgba(150,28,34,.92); } } @media (prefers-reduced-motion: reduce) { body:has(#world.seen) .leave { animation: none; } }
+body:has(#world.seen) .leave { animation: ways 2.6s ease-in-out infinite; } @keyframes ways { 50% { background: rgba(176,108,22,.95); } } @media (prefers-reduced-motion: reduce) { body:has(#world.seen) .leave { animation: none; } }
 .leave::before { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 8px 1px 2px; border: solid; border-width: 0 0 2px 2px; rotate: 45deg; }
 
 /* what is written by hand can be pressed */
