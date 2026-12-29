@@ -1,0 +1,25 @@
+@font-face{font-family:Sans;src:url(/fonts/instrument-sans/files/instrument-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Sans;src:url(/fonts/instrument-sans/files/instrument-sans-latin-600-normal.woff2);font-weight:600}
+:root{--ink:#1c2b39;--soft:#5b6874;--line:#d3d9dd;--paper:#f3f5f5;--blue:#1c3c5c;--ajra:#2e5ca8;--tash:#b03e28}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Sans,system-ui,sans-serif}
+header,main,#sum{max-width:1360px;margin:0 auto;padding:0 40px}header{padding-top:56px}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;font-weight:600;text-wrap:balance}header p{max-width:66ch;margin:0;color:var(--soft)}
+nav{display:grid;grid-template-columns:auto auto auto auto;justify-content:space-between;gap:28px;margin:36px 0 8px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav b{display:block;font-weight:600;margin-bottom:4px}nav a{display:block;color:var(--soft);text-decoration:none;padding:3px 0}nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.part{font-size:19px;color:var(--soft);font-weight:400;margin:88px 0 -40px}
+article{padding:64px 0 0}article h2,#sum h2{font-size:30px;letter-spacing:-.015em;line-height:1.2;margin:0 0 16px;font-weight:600}
+.stage{position:relative;background:#14181c;border-radius:4px;overflow:hidden;aspect-ratio:16/9}.stage img,.stage iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.stage.tall iframe{left:50%;width:auto;height:100%;aspect-ratio:390/844;transform:translateX(-50%)}
+.bar{display:flex;align-items:center;gap:10px;margin:12px 0 28px;flex-wrap:wrap}.bar span{color:var(--soft);margin-left:6px;font-variant-numeric:tabular-nums}
+button{font:600 16px/1 Sans,system-ui,sans-serif;padding:13px 18px;border-radius:4px;border:1px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}button.second{background:transparent;color:var(--blue)}button:hover{filter:brightness(1.15)}button.second:hover{background:#e4eaee;filter:none}button:focus-visible,a:focus-visible{outline:3px solid #7da6cf;outline-offset:2px}
+figure{margin:0}figcaption{color:var(--soft);font-size:15px;margin-top:6px}figure img{display:block;width:100%;height:auto;border-radius:3px;background:#dfe4e6}
+.wide{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.low{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:40px;margin-top:28px;align-items:start}.tallrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.plan img{max-height:560px;width:auto;max-width:100%}.look{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin:0 5px 0 10px}
+dl{display:grid;grid-template-columns:190px minmax(0,72ch);gap:12px 24px;margin:32px 0 0}dt{font-weight:600}dd{margin:0}
+.same{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:32px;align-items:center}.same h2{margin-bottom:8px}.same p{margin:0;max-width:52ch}
+#sum{padding-top:96px;padding-bottom:96px}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:12px 20px 12px 0;border-bottom:1px solid var(--line)}th{font-weight:600}td:last-child{white-space:nowrap}#sum p{max-width:72ch;color:var(--soft)}
+@media(max-width:760px){header,main,#sum{padding-left:18px;padding-right:18px}h1{font-size:34px}nav{grid-template-columns:1fr 1fr}.wide,.low,.look,.same{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}.stage{aspect-ratio:390/700}.stage.tall iframe{width:100%;aspect-ratio:auto}.bar .second{display:none}table,tbody,tr,td{display:block}thead{display:none}td{border:0;padding:2px 0}tr{display:block;border-bottom:1px solid var(--line);padding:12px 0}td:first-child{font-weight:600}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.stage.tall img{visibility:hidden}@media(max-width:760px){.stage.tall img{visibility:visible}}

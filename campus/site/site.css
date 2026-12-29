@@ -1,0 +1,30 @@
+@font-face { font-family: "Hand"; src: url(node_modules/@fontsource/covered-by-your-grace/files/covered-by-your-grace-latin-400-normal.woff2) format("woff2"); font-display: block; }
+@font-face { font-family: "Instrument Sans"; src: url(node_modules/@fontsource/instrument-sans/files/instrument-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; }
+@font-face { font-family: "Young Serif"; src: url(node_modules/@fontsource/young-serif/files/young-serif-latin-400-normal.woff2) format("woff2"); }
+:root { --cream: #fff4e2; --red: #a81f2d; --ease: cubic-bezier(.3,.7,.15,1); }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; background: #2b140a; color: var(--cream); font: 500 16px/1.4 "Instrument Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img, video, svg { display: block; } button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; } [hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #ffc34d; outline-offset: 3px; }
+
+/* inside a picture */
+.live { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; z-index: 69; visibility: hidden; pointer-events: none; }
+#world { position: fixed; inset: 0; z-index: 70; touch-action: none; user-select: none; -webkit-user-select: none; overscroll-behavior: none; } #world canvas { width: 100%; height: 100%; display: block; outline: 0; }
+body:has(#world.seen) .leave { animation: ways 2.6s ease-in-out infinite; } @keyframes ways { 50% { background: rgba(150,28,34,.92); } } @media (prefers-reduced-motion: reduce) { body:has(#world.seen) .leave { animation: none; } }
+.leave::before { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 8px 1px 2px; border: solid; border-width: 0 0 2px 2px; rotate: 45deg; }
+
+/* what is written by hand can be pressed */
+.quill { min-height: 48px; padding: 4px 18px; font: 400 32px/1.1 "Hand", cursive; color: #fff8ea; text-shadow: 0 1px 10px rgb(40 14 4 / .8); background: linear-gradient(90deg, #f3a52b, #f3a52b) 50% 92% / 0 3px no-repeat; transition: background-size .4s var(--ease); } .quill:hover, .quill:focus-visible { background-size: 78% 3px; }
+#ways { position: fixed; z-index: 90; top: max(12px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right)); display: flex; gap: 8px; } .leave { position: fixed; z-index: 90; top: max(12px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); }
+#ways button, .leave { min-height: 44px; padding: 9px 16px; border-radius: 99px; background: rgb(36 14 10 / .62); font-size: 15px; transition: background .2s, opacity .4s; } #ways button:hover, .leave:hover { background: rgb(36 14 10 / .9); }
+
+/* the painted opening and ending */
+#opening, #ending { position: fixed; inset: 0; z-index: 60; overflow: hidden; }
+.look { position: absolute; transform-origin: 0 0; will-change: transform; } .look > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .look video { opacity: 0; } .look video.on { opacity: 1; }
+.look.soft { mask: linear-gradient(90deg, transparent, #000 14% 86%, transparent), linear-gradient(transparent, #000 14% 86%, transparent); mask-composite: intersect; }
+.words { position: absolute; inset: auto 0 max(6vh, 28px); display: grid; justify-items: center; gap: 14px; transition: opacity .5s; } .words.off { opacity: 0; pointer-events: none; }
+.words h1, .words h2 { font: 400 clamp(54px, 8.4vw, 120px)/.95 "Hand", cursive; color: #fff8ea; text-align: center; text-shadow: 0 2px 26px rgb(40 14 4 / .75), 0 1px 4px rgb(40 14 4 / .6); } .words i { font: 400 .62em/1 "Young Serif", serif; color: #f3a52b; margin: 0 .06em; }
+#opening::after, #ending::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgb(40 16 6 / .62)); pointer-events: none; transition: opacity .6s; } .words { z-index: 1; } .playing::after { opacity: 0; }
+#ending .shut { opacity: 0; transition: opacity .5s; } #ending .shut.on { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01s !important; animation-delay: 0s !important; transition-duration: .01s !important; transition-delay: 0s !important; } }

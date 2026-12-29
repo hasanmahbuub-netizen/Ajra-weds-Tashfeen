@@ -1,0 +1,6 @@
+// node tests/prints.mjs [world ...]   the small print of each live world on its page = its first moment -> diary/w-<world>.jpg (8 to 5)
+import { chromium } from 'playwright-core';
+const PAGE = { campus: 'campus.html', classroom: 'place.html?w=classroom', tea: 'place.html?w=canteen', hall: 'place.html?w=hall', expo: 'expo.html', gallery: 'place.html?w=gallery', falgun: 'place.html?w=falgun', boishakh: 'place.html?w=boishakh', lights: 'place.html?w=lights' };
+const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });
+for (const n of process.argv.length > 2 ? process.argv.slice(2) : Object.keys(PAGE)) { const p = await b.newPage({ viewport: { width: 1200, height: 750 } }); p.on('pageerror', (e) => console.log(n, e.message)); await p.goto('http://localhost:4321/worlds/' + PAGE[n]); await p.waitForFunction(() => window.ready, null, { timeout: 40000 }); await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => { film.draw(0); requestAnimationFrame(r); }))); await p.screenshot({ path: `diary/w-${n}.jpg`, type: 'jpeg', quality: 90 }); await p.close(); console.log(n); }
+await b.close();

@@ -1,0 +1,12 @@
+# comes back with: npm ci (in campus/site and campus/motion)
+node_modules/
+.DS_Store
+__pycache__/
+serve.log
+serve.pid
+.lock
+*.joining
+# over 100 MB: these stand in git as pieces (git-big.sh, .git-big)
+/earlier versions/romance-website/v2/ref/all.tar
+/campus/render/film/sets/couple.blend
+/campus/render/film/sets/corridor.blend

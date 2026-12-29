@@ -1,0 +1,5 @@
+// node tests/pages.mjs <WxH> 5L,5R,7R ...   how pages of the diary look -> shots/p_<page>_<width>.jpg
+import { chromium } from 'playwright-core';
+const [width, height] = process.argv[2].split('x').map(Number), b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] }), wait = (t) => new Promise((r) => setTimeout(r, t));
+for (const n of process.argv[3].split(',')) { const p = await b.newPage({ viewport: { width, height }, hasTouch: width < 600 }); p.on('pageerror', (e) => console.log(n, e.message)); await p.goto('http://localhost:4321/#' + parseInt(n, 10)); await p.waitForFunction(() => document.body.classList.contains('up')); await p.evaluate((R) => { site.leads = false; if (R && site.diary().phone) site.diary().go(1); }, n.endsWith('R')); await wait(2300); await p.screenshot({ path: `shots/p_${n}_${width}.jpg`, type: 'jpeg', quality: 85 }); await p.close(); }
+await b.close();

@@ -1,0 +1,3 @@
+// node tools/stills.mjs <file prefix> <WxH> <address> <t> [t ...]      -> <prefix><t>.jpg
+import { start, page } from './browser.mjs'; const [, , out, size, url, ...T] = process.argv, [w, h] = size.split('x').map(Number), b = await start(), p = await page(b, w, h, url, 1);
+for (const t of T) { await p.evaluate(async (t) => { const [s, y, x] = t.split('/').map(Number); film.look.yaw = (y || 0) * Math.PI / 180; film.look.pitch = (x || 0) * Math.PI / 180; await film.go?.(s); await film.draw(s); }, t); await p.screenshot({ path: `${out}${t.replaceAll('/', '_')}.jpg`, type: 'jpeg', quality: 88 }); } await b.close();
