@@ -1,0 +1,33 @@
+00:00.283  blend            | Read blend: "/Users/Anik/Downloads/campus-website-temp/night/film/sets/classroom.blend"
+ENGINE BLENDER_EEVEE EXP 0.800000011920929 AgX AgX - Medium High Contrast WORLD Hazy
+Scene Collection 5 
+  SET 17 
+  CHAIRS 55 
+  PHOTOS 11 
+  PROPS 25 
+  LIGHT 12 
+  OUTSIDE 6 
+  FANS 4 
+CAM_board CAMERA [-0.2, 1.75, 1.35] [0.0, 0.0, 0.0] None None False
+CAM_chair CAMERA [1.25, 1.15, 1.0] [0.0, 0.0, 0.0] None None False
+CAM_door CAMERA [2.55, 2.9, 1.62] [0.0, 0.0, 0.0] None None False
+CAM_front CAMERA [-3.1, -4.4, 1.7] [0.0, 0.0, 0.0] None None False
+CAM_hero CAMERA [-1.35, -2.05, 1.18] [0.0, 0.0, 0.0] None None False
+CHAIR_EMPTY MESH [0.75, 0.0, 0.0] [0.57, 0.78, 0.88] None None False
+CHAIR_HERO MESH [0.0, 0.0, 0.0] [0.57, 0.78, 0.88] None None False
+DIARY MESH [-0.13, -0.35, 0.71] [0.26, 0.2, 0.02] None None False
+DOOR MESH [0.0, 0.0, 0.0] [0.08, 0.97, 2.06] None None False
+PHOTO_1 MESH [-2.42, -5.18, 1.98] [2.12, 0.0, 1.42] 2.12 1.42 False
+PHOTO_10 MESH [-0.94, 3.36, 1.4] [0.42, 0.0, 0.28] 0.42 0.28 False
+PHOTO_11 MESH [-1.5, 3.36, 1.42] [0.36, 0.0, 0.27] 0.36 0.27 False
+PHOTO_2 MESH [0.42, 3.36, 1.86] [0.4, 0.0, 0.3] 0.4 0.3 False
+PHOTO_3 MESH [-0.03, 3.36, 1.9] [0.2, 0.0, 0.3] 0.2 0.3 False
+PHOTO_4 MESH [-0.42, 3.36, 1.82] [0.42, 0.0, 0.28] 0.42 0.28 False
+PHOTO_5 MESH [-0.93, 3.36, 1.9] [0.28, 0.0, 0.36] 0.28 0.36 False
+PHOTO_6 MESH [-1.42, 3.36, 1.84] [0.45, 0.0, 0.3] 0.45 0.3 False
+PHOTO_7 MESH [0.48, 3.36, 1.42] [0.28, 0.0, 0.4] 0.28 0.4 False
+PHOTO_8 MESH [0.06, 3.36, 1.42] [0.42, 0.0, 0.3] 0.42 0.3 False
+PHOTO_9 MESH [-0.46, 3.36, 1.4] [0.3, 0.0, 0.4] 0.3 0.4 False
+WALL_CUT MESH [0.0, 0.0, 0.0] [0.27, 9.0, 3.8] None None False
+tris 212385 135
+

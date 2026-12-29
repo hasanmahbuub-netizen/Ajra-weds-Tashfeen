@@ -1,0 +1,98 @@
+00:00.580  blend            | Read blend: "/Users/Anik/Downloads/campus-website-temp/night/film/sets/plaza.blend"
+ENGINE BLENDER_EEVEE EXP 0.30000001192092896 AgX AgX - Medium High Contrast WORLD WORLD_MORNING
+Scene Collection 7 
+  CAMPUS 181 
+  FOLIAGE 2484 
+  SET 20 
+  BOOTHS 18 
+  PHOTOS 68 
+  PROPS 6 
+  LIGHT_MORNING 4 
+  LIGHT_DUSK 37 hidden
+  HANGING_BANNERS 6 
+BOOTH_1 MESH [0.0, 0.0, 0.0] [2.91, 3.29, 3.45] None None False
+BOOTH_2 MESH [0.0, 0.0, 0.0] [2.98, 3.17, 3.45] None None False
+BOOTH_3 MESH [0.0, 0.0, 0.0] [2.91, 3.34, 3.45] None None False
+BOOTH_4 MESH [0.0, 0.0, 0.0] [2.94, 3.18, 3.45] None None False
+BOOTH_5 MESH [0.0, 0.0, 0.0] [2.98, 3.27, 3.45] None None False
+BOOTH_6 MESH [0.0, 0.0, 0.0] [3.05, 3.37, 3.45] None None False
+BOOTH_7 MESH [0.0, 0.0, 0.0] [2.92, 3.38, 3.45] None None False
+BOOTH_8 MESH [0.0, 0.0, 0.0] [2.92, 3.29, 3.45] None None False
+BOOTH_9 MESH [0.0, 0.0, 0.0] [2.95, 3.4, 3.45] None None False
+CAM_booth CAMERA [-1.2, -13.2, 0.95] [0.0, 0.0, 0.0] None None False
+CAM_canyon CAMERA [-1.0, 3.2, 2.6] [0.0, 0.0, 0.0] None None False
+CAM_dusk CAMERA [0.4, -3.4, 1.25] [0.0, 0.0, 0.0] None None False
+CAM_far CAMERA [2.0, -26.0, 11.0] [0.0, 0.0, 0.0] None None False
+CAM_high CAMERA [3.0, -36.0, 13.5] [0.0, 0.0, 0.0] None None False
+CAM_open CAMERA [0.35, -3.6, 0.75] [0.0, 0.0, 0.0] None None False
+CAM_rise CAMERA [1.2, -17.0, 4.4] [0.0, 0.0, 0.0] None None False
+PHOTO_1 MESH [-8.56, -15.85, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_10 MESH [-8.56, -17.65, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_11 MESH [-6.4, -19.15, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_12 MESH [-6.4, -17.98, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_13 MESH [-8.56, -23.05, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_14 MESH [-8.56, -22.42, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_15 MESH [-8.56, -21.85, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_16 MESH [-8.56, -21.25, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_17 MESH [-6.4, -22.75, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_18 MESH [-6.4, -21.58, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_19 MESH [-8.56, -26.65, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_2 MESH [-8.56, -15.22, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_20 MESH [-8.56, -26.02, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_21 MESH [-8.56, -25.45, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_22 MESH [-8.56, -24.85, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_23 MESH [-6.4, -26.35, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_24 MESH [-6.4, -25.18, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_25 MESH [-8.56, -30.25, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_26 MESH [-8.56, -29.62, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_27 MESH [-8.56, -29.05, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_28 MESH [-8.56, -28.45, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_29 MESH [-6.4, -29.95, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_3 MESH [-8.56, -14.65, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_30 MESH [-6.4, -28.78, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_31 MESH [7.76, -19.65, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_32 MESH [7.76, -20.28, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_33 MESH [7.76, -20.85, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_34 MESH [7.76, -21.45, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_35 MESH [5.6, -19.95, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_36 MESH [5.6, -21.12, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_37 MESH [7.76, -23.25, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_38 MESH [7.76, -23.88, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_39 MESH [7.76, -24.45, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_4 MESH [-8.56, -14.05, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_40 MESH [7.76, -25.05, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_41 MESH [5.6, -23.55, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_42 MESH [5.6, -24.72, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_43 MESH [7.76, -26.85, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_44 MESH [7.76, -27.48, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_45 MESH [7.76, -28.05, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_46 MESH [7.76, -28.65, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_47 MESH [5.6, -27.15, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_48 MESH [5.6, -28.32, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_49 MESH [7.76, -30.45, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_5 MESH [-6.4, -15.55, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_50 MESH [7.76, -31.08, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_51 MESH [7.76, -31.65, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+PHOTO_52 MESH [7.76, -32.25, 0.84] [0.38, 0.0, 0.5] 0.38 0.5 False
+PHOTO_53 MESH [5.6, -30.75, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_54 MESH [5.6, -31.92, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_55 MESH [-4.89, -7.21, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_56 MESH [4.39, -8.01, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_57 MESH [-5.19, -12.6, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_58 MESH [-5.29, -16.8, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_59 MESH [-5.19, -20.4, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_6 MESH [-6.4, -14.38, 0.22] [0.21, 0.0, 0.15] 0.21 0.15 False
+PHOTO_60 MESH [-5.39, -24.0, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_61 MESH [4.59, -18.4, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_62 MESH [4.49, -22.3, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_63 MESH [4.59, -26.0, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_64 MESH [-5.29, -31.6, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_65 MESH [4.69, -33.2, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_66 MESH [-2.2, -36.51, 0.29] [0.62, 0.0, 1.62] 0.62 1.62 False
+PHOTO_67 MESH [2.3, -36.14, 7.01] [8.6, 0.0, 4.9] 8.6 4.9 False
+PHOTO_68 MESH [3.5, -49.06, -0.09] [7.2, 0.0, 1.05] 7.2 1.05 False
+PHOTO_7 MESH [-8.56, -19.45, 0.78] [0.5, 0.0, 0.38] 0.5 0.38 False
+PHOTO_8 MESH [-8.56, -18.82, 0.86] [0.38, 0.0, 0.52] 0.38 0.52 False
+PHOTO_9 MESH [-8.56, -18.25, 0.76] [0.52, 0.0, 0.38] 0.52 0.38 False
+tris 1085316 2831
+

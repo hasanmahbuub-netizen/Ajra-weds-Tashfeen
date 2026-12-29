@@ -1,0 +1,33 @@
+00:00.307  blend            | Read blend: "/Users/Anik/Downloads/campus-website-temp/night/film/sets/bridge.blend"
+ENGINE BLENDER_EEVEE EXP 1.100000023841858 AgX AgX - Medium High Contrast WORLD Hazy
+Scene Collection 4 
+  CAMPUS 175 
+  FOLIAGE 2484 
+  SET 20 
+  BOOTHS 18 
+  PHOTOS 73 
+  PROPS 0 
+  HANGING_BANNERS 8 
+  BRIDGE 8 
+  LIGHT 9 
+BOOTH_1 MESH [38.3, 3.45, -10.36] [2.91, 3.29, 3.45] None None False
+BOOTH_2 MESH [38.3, 3.45, -10.36] [2.98, 3.17, 3.45] None None False
+BOOTH_3 MESH [38.3, 3.45, -10.36] [2.91, 3.34, 3.45] None None False
+BOOTH_4 MESH [38.3, 3.45, -10.36] [2.94, 3.18, 3.45] None None False
+BOOTH_5 MESH [38.3, 3.45, -10.36] [2.98, 3.27, 3.45] None None False
+BOOTH_6 MESH [38.3, 3.45, -10.36] [3.05, 3.37, 3.45] None None False
+BOOTH_7 MESH [38.3, 3.45, -10.36] [2.92, 3.38, 3.45] None None False
+BOOTH_8 MESH [38.3, 3.45, -10.36] [2.92, 3.29, 3.45] None None False
+BOOTH_9 MESH [38.3, 3.45, -10.36] [2.95, 3.4, 3.45] None None False
+CAM_axis CAMERA [0.0, -11.5, 1.5] [0.0, 0.0, 0.0] None None False
+CAM_east CAMERA [-0.9, 0.0, 1.65] [0.0, 0.0, 0.0] None None False
+CAM_low CAMERA [0.9, -4.0, 0.75] [0.0, 0.0, 0.0] None None False
+CAM_out CAMERA [-1.0, 3.0, 1.6] [0.0, 0.0, 0.0] None None False
+PHOTO_1 MESH [0.0, -16.39, 1.65] [1.5, 0.0, 1.0] 1.5 1.0 False
+PHOTO_2 MESH [-1.37, -13.0, 1.62] [0.42, 0.0, 0.59] 0.42 0.594 False
+PHOTO_3 MESH [1.37, -13.0, 1.62] [0.42, 0.0, 0.59] 0.42 0.594 False
+PHOTO_4 MESH [0.0, 16.39, 1.65] [1.5, 0.0, 1.0] 1.5 1.0 False
+PHOTO_5 MESH [-1.37, 13.0, 1.62] [0.42, 0.0, 0.59] 0.42 0.594 False
+PHOTO_6 MESH [1.37, 13.0, 1.62] [0.42, 0.0, 0.59] 0.42 0.594 False
+tris 1078557 2799
+

@@ -1,0 +1,123 @@
+<string>:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+BOOTH BOOTH_1 [-6.46, -11.81, -0.64, -3.55, -8.53, 2.81]
+BOOTH BOOTH_2 [-6.46, -15.4, -0.64, -3.48, -12.23, 2.81]
+BOOTH BOOTH_3 [-6.46, -19.02, -0.64, -3.55, -15.68, 2.81]
+BOOTH BOOTH_4 [-6.46, -22.62, -0.64, -3.52, -19.43, 2.81]
+BOOTH BOOTH_5 [-6.46, -26.21, -0.64, -3.48, -22.94, 2.81]
+BOOTH BOOTH_6 [3.01, -15.21, -0.64, 6.06, -11.84, 2.81]
+BOOTH BOOTH_7 [3.14, -18.78, -0.64, 6.06, -15.41, 2.81]
+BOOTH BOOTH_8 [3.14, -22.34, -0.64, 6.06, -19.05, 2.81]
+BOOTH BOOTH_9 [3.11, -25.96, -0.64, 6.06, -22.56, 2.81]
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:03.238  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_d.exr'
+00:04.159  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_d.exr'
+00:04.883  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_d.exr'
+00:05.168  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_d.exr'
+00:06.042  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_d.exr'
+00:06.929  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_d.exr'
+01:04.368  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_px.jpg'
+02:00.044  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_nx.jpg'
+02:29.718  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_py.jpg'
+02:44.646  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_ny.jpg'
+03:34.236  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_pz.jpg'
+04:21.059  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/01_nz.jpg'
+WEAR DRESS_BOISHAKH 63 ['PHOTO_67', 'PHOTO_68']
+POINT 1 depth 5s pictures 254s
+04:22.397  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_d.exr'
+04:23.477  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_d.exr'
+04:24.289  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_d.exr'
+04:24.616  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_d.exr'
+04:25.518  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_d.exr'
+04:26.399  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_d.exr'
+05:20.632  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_px.jpg'
+06:24.507  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_nx.jpg'
+06:58.176  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_py.jpg'
+07:11.772  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_ny.jpg'
+08:12.945  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_pz.jpg'
+08:55.426  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/02_nz.jpg'
+POINT 2 depth 5s pictures 269s
+08:56.532  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_d.exr'
+08:57.516  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_d.exr'
+08:58.664  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_d.exr'
+08:58.989  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_d.exr'
+08:59.996  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_d.exr'
+09:01.119  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_d.exr'
+09:53.252  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_px.jpg'
+10:49.593  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_nx.jpg'
+11:37.708  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_py.jpg'
+11:53.391  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_ny.jpg'
+12:38.579  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_pz.jpg'
+13:24.289  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/03_nz.jpg'
+POINT 3 depth 6s pictures 263s
+13:25.296  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_d.exr'
+13:26.245  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_d.exr'
+13:27.223  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_d.exr'
+13:27.555  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_d.exr'
+13:28.455  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_d.exr'
+13:29.377  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_d.exr'
+14:16.407  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_px.jpg'
+15:14.053  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_nx.jpg'
+15:57.883  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_py.jpg'
+16:13.374  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_ny.jpg'
+16:56.880  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_pz.jpg'
+17:36.850  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/04_nz.jpg'
+POINT 4 depth 5s pictures 247s
+17:37.858  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_d.exr'
+17:38.806  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_d.exr'
+17:39.815  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_d.exr'
+17:40.131  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_d.exr'
+17:41.086  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_d.exr'
+17:42.188  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_d.exr'
+18:40.171  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_px.jpg'
+19:43.456  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_nx.jpg'
+20:41.203  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_py.jpg'
+20:59.005  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_ny.jpg'
+22:01.511  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_pz.jpg'
+22:52.352  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/05_nz.jpg'
+POINT 5 depth 5s pictures 310s
+22:53.460  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_d.exr'
+22:54.529  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_d.exr'
+22:55.570  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_d.exr'
+22:55.897  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_d.exr'
+22:56.876  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_d.exr'
+22:57.982  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_d.exr'
+23:53.234  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_px.jpg'
+24:57.658  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_nx.jpg'
+25:51.633  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_py.jpg'
+26:19.523  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_ny.jpg'
+27:15.553  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_pz.jpg'
+27:59.943  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/06_nz.jpg'
+POINT 6 depth 6s pictures 302s
+28:00.968  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_d.exr'
+28:01.992  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_d.exr'
+28:02.883  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_d.exr'
+28:03.194  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_d.exr'
+28:04.158  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_d.exr'
+28:05.215  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_d.exr'
+28:53.436  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_px.jpg'
+29:47.564  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_nx.jpg'
+30:28.485  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_py.jpg'
+30:43.422  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_ny.jpg'
+31:30.503  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_pz.jpg'
+32:19.823  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/07_nz.jpg'
+POINT 7 depth 5s pictures 255s
+32:20.704  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_d.exr'
+32:21.687  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_d.exr'
+32:22.644  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_d.exr'
+32:23.001  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_d.exr'
+32:23.922  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_d.exr'
+32:24.991  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_d.exr'
+33:09.130  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_px.jpg'
+34:06.987  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_nx.jpg'
+34:55.364  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_py.jpg'
+35:13.719  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_ny.jpg'
+36:08.453  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_pz.jpg'
+37:02.526  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_boishakh_way/08_nz.jpg'
+POINT 8 depth 5s pictures 277s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
