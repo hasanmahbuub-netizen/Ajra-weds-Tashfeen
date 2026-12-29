@@ -1,0 +1,7 @@
+// node tests/pages.mjs <WxH> <from> <to>: every double page -> shots/p_<width>_NN.jpg (a phone: also its second half, b)
+import { chromium } from 'playwright-core';
+const [, , size, a, z] = process.argv, [width, height] = size.split('x').map(Number), wait = (t) => new Promise((r) => setTimeout(r, t)), log = [], phone = width < 700;
+const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width, height } });
+p.on('console', (m) => ['error', 'warning'].includes(m.type()) && log.push(m.text().slice(0, 300))); p.on('pageerror', (e) => log.push('PAGE ' + e.message)); p.on('response', (r) => r.status() >= 400 && log.push(r.status() + ' ' + r.url()));
+for (let i = +a; i <= +z; i++) { await p.goto('about:blank'); await p.goto('http://localhost:4321/#' + (i || '')); await p.waitForFunction(() => document.body.classList.contains('up')); if (!i) await p.evaluate(async () => { document.querySelector('#opening').hidden = true; site.diary() || (await import('./diary.js')).openDiary({ page: 0, quiet: true }); }); await wait(1300); const f = `shots/p_${width}_${String(i).padStart(2, '0')}`; await p.screenshot({ path: f + 'a.jpg', type: 'jpeg', quality: 82 }); if (phone) { await p.keyboard.press('ArrowRight'); await wait(1300); await p.screenshot({ path: f + 'b.jpg', type: 'jpeg', quality: 82 }); } }
+console.log(size, a, z, log.join('\n') || 'no errors'); await b.close();

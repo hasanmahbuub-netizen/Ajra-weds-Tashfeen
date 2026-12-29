@@ -1,0 +1,20 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:03.257  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/01_px.jpg'
+00:04.633  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/01_nx.jpg'
+00:06.300  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/01_py.jpg'
+00:07.056  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/01_ny.jpg'
+00:10.293  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/01_pz.jpg'
+00:11.584  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/01_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 1 depth 0s pictures 10s
+00:14.158  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/02_px.jpg'
+00:16.643  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/02_nx.jpg'
+00:20.046  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/02_py.jpg'
+00:21.515  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/02_ny.jpg'
+00:27.452  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/02_pz.jpg'
+00:29.343  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_c/02_nz.jpg'
+POINT 2 depth 0s pictures 18s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

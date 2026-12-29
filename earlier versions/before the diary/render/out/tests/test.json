@@ -1,0 +1,2 @@
+{"set":"plaza","shot":"steps","exposure":0.3,"prep":["lighting('LIGHT_MORNING','LIGHT_DUSK','WORLD_MORNING',('dawn',.8,.6),.3)","street()"],
+"points":[[0,-7,0.96],[0,-10,0.96]]}

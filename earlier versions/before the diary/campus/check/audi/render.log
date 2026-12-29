@@ -1,0 +1,138 @@
+00:01.351  blend            | Read blend: "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/sets/audi/audi.blend"
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:03.186  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_d.exr'
+00:04.162  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_d.exr'
+00:04.537  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_d.exr'
+00:05.147  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_d.exr'
+00:06.146  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_d.exr'
+00:07.065  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_d.exr'
+00:22.883  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_px.jpg'
+00:33.879  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_nx.jpg'
+00:38.113  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_py.jpg'
+00:44.880  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_ny.jpg'
+00:56.302  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_pz.jpg'
+01:04.476  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/35_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 35 depth 6s pictures 57s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+00:00.883  blend            | Read blend: "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/sets/audi/audi.blend"
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:02.414  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_d.exr'
+00:03.782  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_d.exr'
+00:04.232  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_d.exr'
+00:05.273  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_d.exr'
+00:06.583  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_d.exr'
+00:07.679  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_d.exr'
+00:18.243  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_px.jpg'
+00:31.070  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_nx.jpg'
+00:32.996  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_py.jpg'
+00:39.901  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_ny.jpg'
+00:50.846  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_pz.jpg'
+00:59.575  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/34_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 34 depth 7s pictures 52s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+00:00.902  blend            | Read blend: "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/sets/audi/audi.blend"
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:02.751  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_d.exr'
+00:04.587  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_d.exr'
+00:05.642  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_d.exr'
+00:07.219  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_d.exr'
+00:08.658  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_d.exr'
+00:10.659  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_d.exr'
+00:26.405  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_px.jpg'
+00:41.917  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_nx.jpg'
+00:43.250  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_py.jpg'
+00:51.842  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_ny.jpg'
+01:06.337  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_pz.jpg'
+01:14.697  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/07_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 7 depth 11s pictures 62s
+01:15.548  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_d.exr'
+01:16.602  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_d.exr'
+01:17.124  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_d.exr'
+01:18.104  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_d.exr'
+01:19.358  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_d.exr'
+01:20.568  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_d.exr'
+01:33.944  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_px.jpg'
+01:45.906  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_nx.jpg'
+01:49.687  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_py.jpg'
+01:56.923  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_ny.jpg'
+02:10.612  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_pz.jpg'
+02:21.342  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/33_nz.jpg'
+POINT 33 depth 6s pictures 61s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+00:01.008  blend            | Read blend: "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/sets/audi/audi.blend"
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:02.129  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_d.exr'
+00:02.970  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_d.exr'
+00:03.199  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_d.exr'
+00:03.763  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_d.exr'
+00:04.483  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_d.exr'
+00:05.226  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_d.exr'
+00:18.407  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_px.jpg'
+00:32.167  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_nx.jpg'
+00:34.159  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_py.jpg'
+00:44.615  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_ny.jpg'
+00:55.967  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_pz.jpg'
+01:08.191  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/30_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 30 depth 4s pictures 63s
+01:08.924  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_d.exr'
+01:09.797  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_d.exr'
+01:10.028  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_d.exr'
+01:10.587  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_d.exr'
+01:11.256  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_d.exr'
+01:12.042  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_d.exr'
+01:31.004  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_px.jpg'
+01:43.356  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_nx.jpg'
+01:47.047  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_py.jpg'
+01:59.033  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_ny.jpg'
+02:06.914  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_pz.jpg'
+02:19.477  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/31_nz.jpg'
+POINT 31 depth 4s pictures 67s
+02:20.489  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_d.exr'
+02:21.637  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_d.exr'
+02:22.000  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_d.exr'
+02:22.869  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_d.exr'
+02:23.917  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_d.exr'
+02:24.730  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_d.exr'
+02:36.536  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_px.jpg'
+02:49.093  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_nx.jpg'
+02:52.485  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_py.jpg'
+02:59.736  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_ny.jpg'
+03:10.123  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_pz.jpg'
+03:20.845  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/32_nz.jpg'
+POINT 32 depth 5s pictures 56s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+00:00.800  blend            | Read blend: "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/sets/audi/audi.blend"
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:14.923  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/06_ny.jpg'
+00:27.121  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/06_pz.jpg'
+00:35.418  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/check/audi/hall/audi/06_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 6 depth 0s pictures 34s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

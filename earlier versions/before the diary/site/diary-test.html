@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>The notebook</title>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>html,body{height:100%;margin:0;background:#3a2416;overflow:hidden}#b{position:absolute;left:38%;top:45%;width:220px;height:130px;background:#8a1420;color:#fff4e2;border:0;font:16px sans-serif}</style></head>
+<body><button id="b">Open the notebook</button><script type="module">
+import { openDiary } from './diary.js'; const b = document.getElementById('b'), h = new URLSearchParams(location.search);
+b.onclick = () => { const r = b.getBoundingClientRect(); return openDiary({ from: { x: r.x, y: r.y, w: r.width, h: r.height }, page: +h.get('page') || 0, onclose: () => { window.shut = true; } }); };
+if (h.has('page')) b.onclick().then(() => { window.opened = true; });
+</script></body></html>

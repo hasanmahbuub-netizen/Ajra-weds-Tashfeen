@@ -1,0 +1,20 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:06.063  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/04_px.jpg'
+00:06.860  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/04_nx.jpg'
+00:07.806  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/04_py.jpg'
+00:08.662  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/04_ny.jpg'
+00:10.006  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/04_pz.jpg'
+00:10.805  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/04_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 4 depth 0s pictures 9s
+00:13.100  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/10_px.jpg'
+00:14.813  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/10_nx.jpg'
+00:16.317  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/10_py.jpg'
+00:17.319  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/10_ny.jpg'
+00:18.674  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/10_pz.jpg'
+00:19.831  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_classroom/10_nz.jpg'
+POINT 10 depth 0s pictures 9s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

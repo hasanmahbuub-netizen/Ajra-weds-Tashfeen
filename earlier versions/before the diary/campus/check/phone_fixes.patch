@@ -1,0 +1,33 @@
+--- a/main.js
++++ b/main.js
+@@ -138,7 +138,7 @@
+ /* ---------- hands: wheel, finger, mouse, keys ---------- */
+ const box = $('#eye'); let drag = null, wheelRest = 0;
+ addEventListener('wheel', (e) => {
+-  if (document.body.classList.contains('reading')) return; e.preventDefault(); const k = e.deltaMode === 1 ? 32 : 1, y = e.deltaY * k, x = e.deltaX * k;
++  if (document.body.classList.contains('reading') || e.target.closest?.('#places')) return; e.preventDefault(); const k = e.deltaMode === 1 ? 32 : 1, y = e.deltaY * k, x = e.deltaX * k;
+   if (S.held) { const H = S.held, d = Math.abs(x) > Math.abs(y) ? x : y; H.to = clamp(H.to + d * .0022, 0, H.all.length - 1); clearTimeout(wheelRest); wheelRest = setTimeout(() => { H.to = Math.round(H.to); }, 170); return; }
+   if (Math.abs(x) > Math.abs(y) * 1.4) S.vy += x * .0009; else walk(clamp(y, -90, 90) * .0036);
+ }, { passive: false });
+@@ -147,7 +147,9 @@
+   if (!drag) { hover(e); return; }
+   const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; drag.far = Math.max(drag.far, Math.hypot(e.clientX - drag.x0, e.clientY - drag.y0));
+   if (S.held) { S.held.u = clamp(S.held.u - dx / innerWidth * 1.6, -.3, S.held.all.length - .7); drag.vx = dx; return; }
+-  const k = cam.fov * Math.PI / 180 / innerHeight * 1.15; S.oy -= dx * k; S.op += dy * k; S.vy = -dx * k * 60; S.vp = dy * k * 60; S.dragged = performance.now(); S.following = false;
++  const k = cam.fov * Math.PI / 180 / innerHeight * 1.15;
++  if (e.pointerType === 'touch' && Math.abs(dy) > Math.abs(dx)) { walk(-dy * .007); return; }   // a finger walks up and down, and looks to the sides
++  S.oy -= dx * k; S.op += dy * k; S.vy = -dx * k * 60; S.vp = dy * k * 60; S.dragged = performance.now(); S.following = false;
+ });
+ const up = (e) => {
+   if (!drag) return; const d = drag; drag = null;
+--- a/style.css
++++ b/style.css
+@@ -31,3 +31,8 @@
+ #prev, #next { position: absolute; top: 50%; width: 56px; height: 72px; margin-top: -36px; } #prev { left: 8px; } #next { right: 8px; transform: scaleX(-1); }
+ #prev::before, #next::before { content: ""; position: absolute; inset: 24px 20px; border: solid var(--cream); border-width: 0 0 2.5px 2.5px; transform: rotate(45deg); width: 18px; height: 18px; }
+ @media (max-width: 700px) { #title { bottom: 100px; } #prev, #next { display: none; } }
++
++#open { white-space: nowrap; }
++#now, #sound, #close { background: rgb(36 14 14 / .62); border-radius: 99px; padding: 12px 18px; text-shadow: none; }
++#places button { min-height: 44px; }
++@media (max-aspect-ratio: 4/5) { #first { background: linear-gradient(transparent 48%, #2a1613 66%), url(photos/banner.jpg) 56% 0 / auto 68% no-repeat #2a1613; } }

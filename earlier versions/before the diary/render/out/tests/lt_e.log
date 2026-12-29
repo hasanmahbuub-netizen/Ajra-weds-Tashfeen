@@ -1,0 +1,30 @@
+<string>:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+BOOTH BOOTH_1 [-6.46, -11.81, -0.64, -3.55, -8.53, 2.81]
+BOOTH BOOTH_2 [-6.46, -15.4, -0.64, -3.48, -12.23, 2.81]
+BOOTH BOOTH_3 [-6.46, -19.02, -0.64, -3.55, -15.68, 2.81]
+BOOTH BOOTH_4 [-6.46, -22.62, -0.64, -3.52, -19.43, 2.81]
+BOOTH BOOTH_5 [-6.46, -26.21, -0.64, -3.48, -22.94, 2.81]
+BOOTH BOOTH_6 [3.01, -15.21, -0.64, 6.06, -11.84, 2.81]
+BOOTH BOOTH_7 [3.14, -18.78, -0.64, 6.06, -15.41, 2.81]
+BOOTH BOOTH_8 [3.14, -22.34, -0.64, 6.06, -19.05, 2.81]
+BOOTH BOOTH_9 [3.11, -25.96, -0.64, 6.06, -22.56, 2.81]
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:03.346  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/01_px.jpg'
+00:04.851  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/01_nx.jpg'
+00:06.788  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/01_py.jpg'
+00:07.492  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/01_ny.jpg'
+00:10.864  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/01_pz.jpg'
+00:12.180  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/01_nz.jpg'
+POINT 1 depth 0s pictures 11s
+00:14.269  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/02_px.jpg'
+00:16.243  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/02_nx.jpg'
+00:18.871  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/02_py.jpg'
+00:19.763  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/02_ny.jpg'
+00:25.135  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/02_pz.jpg'
+00:26.456  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/lt_e/02_nz.jpg'
+POINT 2 depth 0s pictures 14s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

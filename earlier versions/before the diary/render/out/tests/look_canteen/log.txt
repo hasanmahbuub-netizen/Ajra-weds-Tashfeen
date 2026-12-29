@@ -1,0 +1,14 @@
+00:00.458  blend            | Read blend: "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/sets/canteen/canteen.blend"
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:01.734  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_canteen/08_px.jpg'
+00:02.788  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_canteen/08_nx.jpg'
+00:03.269  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_canteen/08_py.jpg'
+00:03.866  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_canteen/08_ny.jpg'
+00:04.510  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_canteen/08_pz.jpg'
+00:05.776  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_canteen/08_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 8 depth 0s pictures 5s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

@@ -1,0 +1,46 @@
+@font-face { font-family: "Hand"; src: url(node_modules/@fontsource/covered-by-your-grace/files/covered-by-your-grace-latin-400-normal.woff2) format("woff2"); font-display: block; }
+@font-face { font-family: "Instrument Sans"; src: url(node_modules/@fontsource/instrument-sans/files/instrument-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; }
+@font-face { font-family: "Young Serif"; src: url(node_modules/@fontsource/young-serif/files/young-serif-latin-400-normal.woff2) format("woff2"); }
+:root { --cream: #fff4e2; --red: #a81f2d; --ease: cubic-bezier(.3,.7,.15,1); }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; background: #2b140a; color: var(--cream); font: 500 16px/1.4 "Instrument Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img, video, svg { display: block; } button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; } [hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #ffc34d; outline-offset: 3px; }
+
+/* one kind of button everywhere: the red paint of the diary */
+.act { min-height: 54px; padding: 8px 28px 6px; font: 400 27px/1.1 "Hand", cursive; color: #fbf8f3; background: var(--red); border-radius: 16px 13px 17px 12px / 13px 17px 12px 16px; box-shadow: 0 3px 14px rgb(20 6 0 / .4); white-space: nowrap; transition: background .2s, transform .2s, opacity .35s; }
+.act:hover { background: #c02737; } .act:active { transform: scale(.97); }
+#sound, .leave { position: fixed; z-index: 90; top: max(12px, env(safe-area-inset-top)); min-height: 44px; padding: 9px 16px; border-radius: 99px; background: rgb(36 14 10 / .62); font-size: 15px; transition: background .2s, opacity .4s; }
+#sound { right: max(12px, env(safe-area-inset-right)); } .leave { left: max(12px, env(safe-area-inset-left)); } #sound:hover, .leave:hover { background: rgb(36 14 10 / .9); }
+
+/* the painted opening and ending */
+#opening, #ending { position: fixed; inset: 0; z-index: 60; overflow: hidden; }
+.look { position: absolute; transform-origin: 0 0; will-change: transform; } .look > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .look video { opacity: 0; } .look video.on { opacity: 1; }
+.look.soft { mask: linear-gradient(90deg, transparent, #000 14% 86%, transparent), linear-gradient(transparent, #000 14% 86%, transparent); mask-composite: intersect; }
+.words { position: absolute; inset: auto 0 max(6vh, 28px); display: grid; justify-items: center; gap: 14px; transition: opacity .5s; } .words.off { opacity: 0; pointer-events: none; }
+.words h1, .words h2 { font: 400 clamp(54px, 8.4vw, 120px)/.95 "Hand", cursive; color: #fff8ea; text-align: center; text-shadow: 0 2px 26px rgb(40 14 4 / .75), 0 1px 4px rgb(40 14 4 / .6); } .words i { font: 400 .62em/1 "Young Serif", serif; color: #f3a52b; margin: 0 .06em; }
+#opening::after, #ending::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgb(40 16 6 / .62)); pointer-events: none; transition: opacity .6s; } .words { z-index: 1; } .playing::after { opacity: 0; }
+#ending .shut { opacity: 0; transition: opacity .5s; } #ending .shut.on { opacity: 1; }
+
+/* a world */
+#world { position: fixed; inset: 0; z-index: 70; overflow: hidden; background: #1c0f09; transform-origin: 0 0; touch-action: none; user-select: none; -webkit-user-select: none; }
+#world .stage, #world .stage > * { position: absolute; inset: 0; width: 100%; height: 100%; } #world .stage img { object-fit: cover; } #world svg text { font-family: "Hand", cursive; }
+#world .bar { position: absolute; z-index: 5; inset: auto 0 max(26px, env(safe-area-inset-bottom)); display: flex; justify-content: center; pointer-events: none; } #world .act { pointer-events: auto; }
+#world .leave, #world .act { opacity: 0; } #world.there .leave, #world.there .act { opacity: 1; } #world.busy .act { opacity: .45; } #world.leaving .leave, #world.leaving .act { opacity: 0; }
+.blur { filter: blur(34px) brightness(.5) saturate(1.1); transform: scale(1.16); }
+.film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } #world > .blur { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (max-aspect-ratio: 1/1) { .film { object-fit: contain; } }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+.prints { position: absolute; right: 3.5vw; top: 50%; translate: 0 -54%; width: min(25vw, 42vh); aspect-ratio: .74; } .prints figure { position: absolute; inset: 0; padding: 5% 5% 17%; background: #fbf8f1; box-shadow: 0 14px 34px rgb(30 10 0 / .42); rotate: var(--r); animation: drop .8s var(--ease) both; } .prints img { width: 100%; height: 100%; object-fit: cover; background: #2f2a2a; animation: develop 2.6s .3s ease-out both; }
+@keyframes drop { from { transform: translateY(-120%) rotate(8deg); opacity: 0; } } @keyframes develop { from { filter: brightness(.16) saturate(.1) sepia(.7); } to { filter: none; } }
+@media (max-aspect-ratio: 8/10) { .prints { right: 50%; top: 76px; translate: 50% 0; width: min(44vw, 27vh); } }
+.reel, .shot { position: absolute; inset: 0; } .shot { overflow: hidden; display: flex; align-items: center; justify-content: center; gap: clamp(12px, 2vw, 32px); padding: 68px 4vw 98px; background: #1c0f09; } .shot .blur { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shot img:not(.blur) { position: relative; max-width: 100%; max-height: 100%; min-width: 0; object-fit: contain; border: clamp(6px, .8vw, 12px) solid #fbf8f1; box-shadow: 0 18px 50px rgb(20 6 0 / .5); } .shot.n2 img:not(.blur) { max-width: 44vw; }
+.shaft { position: absolute; inset: 0; background: #17120f; } .cabin { position: absolute; inset: 0; overflow: hidden; display: grid; place-items: center; padding: 84px 5vw 98px; } .cabin .blur { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .cabin img:not(.blur) { position: relative; max-width: 100%; max-height: 100%; min-height: 0; object-fit: contain; border: clamp(6px, .8vw, 12px) solid #fbf8f1; box-shadow: 0 18px 50px rgb(0 0 0 / .5); }
+.door { position: absolute; top: 0; bottom: 0; width: 50.1%; transition: transform .85s cubic-bezier(.6,0,.2,1); background: linear-gradient(90deg, rgb(255 255 255 / .1), transparent 20% 78%, rgb(0 0 0 / .22)), repeating-linear-gradient(90deg, rgb(255 255 255 / .035) 0 1px, transparent 1px 3px), linear-gradient(100deg, #8d8983, #c9c4bb 34%, #a39e96 52%, #d6d1c7 72%, #8f8a83); } .door.l { left: 0; box-shadow: inset -3px 0 0 #4b4743; } .door.r { right: 0; box-shadow: inset 3px 0 0 #4b4743; } .open .door.l { transform: translateX(-97%); } .open .door.r { transform: translateX(97%); }
+.lintel { position: absolute; inset: 0 0 auto; height: 74px; display: grid; place-items: center; background: linear-gradient(#5b5650, #3d3935); box-shadow: 0 5px 16px rgb(0 0 0 / .45); } .lintel span { min-width: 74px; padding: 2px 14px 0; text-align: center; font: 400 42px/1.1 "Hand", cursive; color: #ff9d57; background: #190f0b; border-radius: 6px; text-shadow: 0 0 14px rgb(255 120 40 / .75); }
+.bulbs { position: absolute; inset: 0 0 auto; pointer-events: none; } .bulbs svg { width: 100%; height: auto; } @media (max-aspect-ratio: 8/10) { .bulbs svg { height: 170px; } } .glass { fill: #4b3b30; stroke: #1b1210; stroke-width: 1.4; transition: fill .16s; transition-delay: calc(var(--i) * 32ms); } .halo { fill: #ffbf5e; opacity: 0; transition: opacity .3s; transition-delay: calc(var(--i) * 32ms); }
+.dark .reel { filter: brightness(.13) saturate(.7); transition: filter 1.9s ease-in-out; } .lit .reel { filter: none; } .lit .glass { fill: #ffe0a0; } .lit .halo { opacity: .34; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01s !important; animation-delay: 0s !important; transition-duration: .01s !important; transition-delay: 0s !important; } }
+#world[data-name="lights"] .shot { padding-top: 104px; }
+@media (max-width: 620px) { .lintel { height: 128px; align-items: end; padding-bottom: 10px; } .cabin { padding-top: 142px; } #world[data-name="lights"] .shot { padding-top: 160px; } .bulbs { top: 62px; } }

@@ -1,0 +1,20 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:40.749  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/01_px.jpg'
+00:52.557  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/01_nx.jpg'
+00:58.134  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/01_py.jpg'
+01:04.659  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/01_ny.jpg'
+01:17.869  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/01_pz.jpg'
+01:22.686  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/01_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 1 depth 0s pictures 74s
+01:33.339  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/02_px.jpg'
+01:39.139  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/02_nx.jpg'
+01:42.647  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/02_py.jpg'
+01:45.958  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/02_ny.jpg'
+01:50.153  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/02_pz.jpg'
+01:55.802  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/t_bridge/02_nz.jpg'
+POINT 2 depth 0s pictures 33s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

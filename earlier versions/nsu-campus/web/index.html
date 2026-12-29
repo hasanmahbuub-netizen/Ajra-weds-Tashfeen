@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>NSU campus in 3D</title>
+<meta name="claude:search" content="An interactive 3D model of the North South University campus that opens in the browser. Drag to turn the whole campus from above, walk through the courts and plaza at eye level, jump to named places, or play a one-minute camera tour. Daylight look with soft shadows, brick entrance, trees and the surrounding city. A virtual campus tour or walkthrough.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@450;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14171c);--ink:light-dark(#15181d,#f3f4f6);--soft:light-dark(#555c66,#b4bac4);--blue:light-dark(#0d4696,#8fb8ff);--on:light-dark(#fff,#0c1a30);--hover:light-dark(#e9eef7,#262c36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:#c9d6df;color:var(--ink);font:450 16px/1.4 "Hanken Grotesk",system-ui,sans-serif}
+canvas,#poster{position:absolute;inset:0;width:100%;height:100%;display:block}
+canvas{touch-action:none;outline:none;cursor:grab}canvas:active{cursor:grabbing}
+#poster{object-fit:cover;transition:opacity .7s;pointer-events:none}
+.gone{opacity:0!important;visibility:hidden}
+button{font:600 15px/1 inherit;font-family:inherit;color:inherit;background:none;border:0;border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer;white-space:nowrap}
+button:hover{background:var(--hover)}
+button:focus-visible,canvas:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+button[aria-pressed=true]{background:var(--blue);color:var(--on)}
+.panel{background:var(--bg);border-radius:12px;box-shadow:0 2px 14px #0003}
+header{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;pointer-events:none}
+header>*{pointer-events:auto}
+h1{font-size:19px;line-height:1.15;font-weight:700;margin:0;padding:13px 16px}
+nav{display:flex;padding:4px;gap:2px}
+footer{position:absolute;bottom:16px;left:0;right:0;display:grid;justify-items:center;gap:10px;padding:0 16px;pointer-events:none}
+footer>*{pointer-events:auto;max-width:100%}
+#places{position:relative;display:flex;overflow-x:auto;padding:4px;gap:2px;scrollbar-width:none}
+#places button{flex:none}
+#hint{padding:8px 14px;font-size:14px;color:var(--soft);margin:0;text-align:center}
+#load{padding:14px 18px;width:min(340px,100%)}
+#load p{margin:0 0 10px;font-weight:600}
+#load div{height:6px;border-radius:3px;background:var(--hover);overflow:hidden}
+#load i{display:block;height:100%;width:0;background:var(--blue)}
+.tag{position:absolute;left:0;top:0;padding:0 12px;min-height:34px;font-size:14px;background:var(--bg);box-shadow:0 1px 8px #0003;will-change:transform}
+#stick{position:absolute;left:24px;bottom:150px;width:112px;height:112px;border-radius:50%;background:#fff5;border:2px solid #fffb;touch-action:none}
+#stick i{position:absolute;left:32px;top:32px;width:44px;height:44px;border-radius:50%;background:#fff}
+[hidden]{display:none!important}
+@media(max-width:620px){header{flex-direction:column;gap:8px}h1{font-size:17px;padding:10px 14px}}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/","three-mesh-bvh":"./lib/three-mesh-bvh.js"}}</script>
+</head><body>
+<canvas id="view" tabindex="0" aria-label="3D view of the campus"></canvas>
+<img id="poster" src="poster.jpg" alt="The North South University campus seen from above">
+<div id="tags"></div>
+<div id="stick" hidden aria-hidden="true"><i></i></div>
+<header>
+  <h1 class="panel">North South University campus</h1>
+  <nav class="panel" id="modes" hidden>
+    <button id="m-above" aria-pressed="true">From above</button><button id="m-walk" aria-pressed="false">Walk</button><button id="m-tour" aria-pressed="false">Play tour</button><button id="m-full" aria-pressed="false">Full screen</button>
+  </nav>
+</header>
+<footer>
+  <div id="load" class="panel" role="status"><p id="msg">Loading the campus</p><div><i id="bar"></i></div></div>
+  <p id="hint" class="panel" hidden></p>
+  <div id="places" class="panel" hidden></div>
+</footer>
+<script type="module" src="app.js"></script>
+</body></html>

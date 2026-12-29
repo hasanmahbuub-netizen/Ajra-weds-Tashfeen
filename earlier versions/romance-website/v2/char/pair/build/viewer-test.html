@@ -1,0 +1,10 @@
+<!DOCTYPE html><style>body{margin:0}</style><script type="importmap">{"imports":{"three":"/t3/node_modules/three/build/three.module.js","three/addons/":"/t3/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(640,640);document.body.append(r.domElement);r.toneMapping=T.ACESFilmicToneMapping;r.shadowMap.enabled=true;
+const s=new T.Scene();s.background=new T.Color(0xd8cfc2);s.add(new T.HemisphereLight(0xfff4e6,0x9a8878,2.0));const d=new T.DirectionalLight(0xfff0dc,2.6);d.position.set(-2,4,-4);d.castShadow=true;d.shadow.mapSize.set(2048,2048);d.shadow.normalBias=.02;s.add(d);const g=new T.Mesh(new T.PlaneGeometry(20,20),new T.MeshStandardMaterial({color:0xcfc3b2}));g.rotation.x=-Math.PI/2;g.receiveShadow=true;s.add(g);
+const c=new T.PerspectiveCamera(30,1,.1,50),L=new GLTFLoader(),P={};
+for(const [n,x] of [['ajra',.33],['tashfeen',-.33]]){const m=await L.loadAsync('/web/'+n+'.glb');m.scene.position.x=x;s.add(m.scene);m.scene.traverse(o=>{if(o.isMesh){o.castShadow=!/_face_/.test(o.name);o.frustumCulled=false}});P[n]={m,mx:new T.AnimationMixer(m.scene)}}
+window.info=()=>Object.fromEntries(Object.entries(P).map(([n,p])=>{const b=new T.Box3();p.m.scene.traverse(o=>{if(/skin/.test(o.name)&&o.isMesh){o.computeBoundingBox();b.union(o.boundingBox.clone().applyMatrix4(o.matrixWorld))}});return[n,{clips:p.m.animations.map(a=>a.name+':'+a.duration.toFixed(2)),top:b.max.y,fz:[b.min.z,b.max.z]}]}));
+window.shot=(clip,t,face,cam)=>{for(const n in P){const p=P[n];p.mx.stopAllAction();const a=p.m.animations.find(a=>a.name===clip);if(a){p.mx.clipAction(a).play();p.mx.setTime(t)}p.m.scene.traverse(o=>{if(/_face_/.test(o.name))o.visible=o.name.endsWith('_'+face)})}
+const[a,h,ds,ty]=cam;c.position.set(Math.sin(a)*ds,h,-Math.cos(a)*ds);c.lookAt(0,ty,0);r.render(s,c)};window.ready=1</script>

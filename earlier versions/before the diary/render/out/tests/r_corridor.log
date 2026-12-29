@@ -1,0 +1,13 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:18.989  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/r_corridor/04_px.jpg'
+00:26.143  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/r_corridor/04_nx.jpg'
+00:35.567  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/r_corridor/04_py.jpg'
+00:41.707  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/r_corridor/04_ny.jpg'
+00:45.827  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/r_corridor/04_pz.jpg'
+00:51.966  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/r_corridor/04_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 4 depth 0s pictures 41s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

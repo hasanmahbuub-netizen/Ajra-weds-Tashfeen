@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Air and sound, a test page</title>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#222}canvas{width:100vw;height:100vh;display:block}nav{position:fixed;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:4px;padding:8px}nav a,nav button{font:13px system-ui;color:#fff;background:#0009;padding:5px 9px;border:0;text-decoration:none}body.bare nav{display:none}</style></head>
+<body><canvas id="eye"></canvas><nav></nav>
+<script type="module">
+// life-test.html#rain           one kind of air (and its sound, after "sound" is pressed)
+// ?at=3&yaw=20&pitch=-5&plain   standing point, where to look in degrees; plain = no darkening for rain and evening
+import * as T from 'three'; import { Eye, Place } from './world.js'; import { air } from './life.js'; import { Sound } from './sound.js';
+const Q = new URLSearchParams(location.search), eye = new Eye(document.querySelector('#eye')), cam = eye.cam, P = new Place(Q.get('place') || 'plaza'); P.gl = eye.gl; if (Q.has('bare')) document.body.className = 'bare';
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, S = window.S = { at: +(Q.get('at') || 3), yaw: +(Q.get('yaw') || 180), pitch: +(Q.get('pitch') || -3), eye, air, T, amount: 1, on: true };
+await P.open(); let N = P.node(S.at); await N.loading;
+// only a rough stand-in for the light of the real seasons, which are rendered elsewhere
+const LIGHT = { rain: [.62, .67, .72], evening: [.30, .27, .38] }, tint = { value: new T.Vector3(1, 1, 1) };
+const dress = (N) => { if (N.dressed) return; N.dressed = true; N.mat.uniforms.tint = tint; N.mat.fragmentShader = 'uniform vec3 tint;' + N.mat.fragmentShader.replace('look(vD), vS', 'look(vD) * tint, vS'); N.mat.needsUpdate = true; }; dress(N);
+const sound = window.sound = new Sound([1e9, 1e9]), kinds = ['morning', 'falgun', 'boishakh', 'rain', 'fair', 'company', 'evening', 'room', 'none'], only = ['canteen', 'hallway', 'audi'];
+const go = () => { const k = location.hash.slice(1) || 'morning'; air.set(k, eye, calm); sound.place(k); const l = !Q.has('plain') && LIGHT[k] || [1, 1, 1]; tint.value.set(...l); };
+const nav = document.querySelector('nav'); for (const k of [...kinds, ...only]) { const a = document.createElement('a'); a.href = '#' + k; a.textContent = k; nav.append(a); }
+const b = (n, f) => { const x = document.createElement('button'); x.textContent = n; x.onclick = f; nav.append(x); }; b('sound', () => sound.toggle()); b('lift', () => sound.touch('lift')); b('back', () => sound.touch('back')); b('page', () => sound.touch('page')); b('step', () => sound.step(location.hash.slice(1)));
+addEventListener('hashchange', go); go();
+let drag; addEventListener('pointerdown', (e) => { drag = e; }); addEventListener('pointerup', () => { drag = null; }); addEventListener('pointermove', (e) => { if (drag) { S.yaw -= (e.clientX - drag.clientX) * .08; S.pitch += (e.clientY - drag.clientY) * .08; drag = e; } });
+const fit = () => eye.size(innerWidth, innerHeight, Math.min(devicePixelRatio, 2)); addEventListener('resize', fit); fit(); const R = Math.PI / 180;
+S.draw = (now) => { const n = P.node(S.at); if (n.ready) { N = n; dress(N); } cam.position.copy(N.pos); cam.quaternion.setFromEuler(new T.Euler(S.pitch * R, -S.yaw * R, 0, 'YXZ')); cam.fov = cam.aspect < 1 ? 72 : 62; cam.updateProjectionMatrix(); cam.updateMatrixWorld(); air.move(now / 1000, cam, S.amount); const B = S.two && P.node(S.at + 1); if (B?.ready) dress(B); eye.scene(N, B?.ready ? B : null, .5, []); eye.last.u.mix_.value = 1; eye.finish(); };
+const loop = (now) => { requestAnimationFrame(loop); if (S.on) S.draw(now); }; requestAnimationFrame(loop); document.body.classList.add('up');
+</script></body></html>

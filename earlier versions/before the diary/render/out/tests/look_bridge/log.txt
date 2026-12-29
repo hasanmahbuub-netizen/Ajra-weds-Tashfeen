@@ -1,0 +1,23 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:19.661  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_bridge/09_px.jpg'
+00:21.040  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_bridge/09_nx.jpg'
+00:21.760  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_bridge/09_py.jpg'
+00:22.330  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_bridge/09_ny.jpg'
+00:23.336  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_bridge/09_pz.jpg'
+00:24.271  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_bridge/09_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+lamp LOBBY_N AREA 49.0 (1.0, 0.81, 0.6)
+lamp LOBBY_S AREA 49.0 (1.0, 0.81, 0.6)
+sun off SKY_EAST 0.8999999761581421
+sun off SKY_WEST 0.8999999761581421
+sun off SKY_ZENITH 2.299999952316284
+sun off SUN 9.0
+glow glass_streak 0.9 ['BRIDGE_REFLECTIONS']
+glow lampglow 1.5 ['Ground_east_of_lane', 'Lamp_posts', 'Library_auditorium_seating', 'NAC_loggia']
+glow tube2 3.2 ['BRIDGE_ROOF']
+background strength 1.899999976158142
+POINT 9 depth 0s pictures 8s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

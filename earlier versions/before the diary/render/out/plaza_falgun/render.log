@@ -1,0 +1,110 @@
+<string>:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+BOOTH BOOTH_1 [-6.46, -11.81, -0.64, -3.55, -8.53, 2.81]
+BOOTH BOOTH_2 [-6.46, -15.4, -0.64, -3.48, -12.23, 2.81]
+BOOTH BOOTH_3 [-6.46, -19.02, -0.64, -3.55, -15.68, 2.81]
+BOOTH BOOTH_4 [-6.46, -22.62, -0.64, -3.52, -19.43, 2.81]
+BOOTH BOOTH_5 [-6.46, -26.21, -0.64, -3.48, -22.94, 2.81]
+BOOTH BOOTH_6 [3.01, -15.21, -0.64, 6.06, -11.84, 2.81]
+BOOTH BOOTH_7 [3.14, -18.78, -0.64, 6.06, -15.41, 2.81]
+BOOTH BOOTH_8 [3.14, -22.34, -0.64, 6.06, -19.05, 2.81]
+BOOTH BOOTH_9 [3.11, -25.96, -0.64, 6.06, -22.56, 2.81]
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:03.702  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_d.exr'
+00:05.010  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_d.exr'
+00:06.175  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_d.exr'
+00:06.785  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_d.exr'
+00:08.186  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_d.exr'
+00:09.207  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_d.exr'
+00:16.467  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_px.jpg'
+00:21.863  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_nx.jpg'
+00:27.190  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_py.jpg'
+00:33.404  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_ny.jpg'
+00:44.755  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_pz.jpg'
+00:49.261  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/01_nz.jpg'
+WEAR DRESS_FALGUN 21 ['PHOTO_67', 'PHOTO_68']
+POINT 1 depth 7s pictures 40s
+00:50.365  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_d.exr'
+00:51.429  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_d.exr'
+00:52.263  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_d.exr'
+00:52.631  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_d.exr'
+00:53.647  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_d.exr'
+00:54.414  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_d.exr'
+00:58.751  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_px.jpg'
+01:03.476  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_nx.jpg'
+01:11.712  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_py.jpg'
+01:16.214  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_ny.jpg'
+01:25.286  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_pz.jpg'
+01:28.976  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/02_nz.jpg'
+POINT 2 depth 5s pictures 34s
+01:30.048  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_d.exr'
+01:31.058  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_d.exr'
+01:31.873  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_d.exr'
+01:32.163  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_d.exr'
+01:33.186  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_d.exr'
+01:33.963  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_d.exr'
+01:38.243  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_px.jpg'
+01:43.293  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_nx.jpg'
+01:49.436  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_py.jpg'
+01:53.142  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_ny.jpg'
+02:04.382  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_pz.jpg'
+02:09.248  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/03_nz.jpg'
+POINT 3 depth 5s pictures 35s
+02:10.578  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_d.exr'
+02:11.994  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_d.exr'
+02:13.054  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_d.exr'
+02:13.364  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_d.exr'
+02:14.474  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_d.exr'
+02:15.385  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_d.exr'
+02:20.179  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_px.jpg'
+02:25.562  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_nx.jpg'
+02:30.938  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_py.jpg'
+02:36.027  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_ny.jpg'
+02:45.491  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_pz.jpg'
+02:49.887  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/04_nz.jpg'
+POINT 4 depth 6s pictures 34s
+02:51.089  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_d.exr'
+02:52.253  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_d.exr'
+02:53.352  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_d.exr'
+02:53.691  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_d.exr'
+02:54.676  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_d.exr'
+02:55.516  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_d.exr'
+03:00.134  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_px.jpg'
+03:05.247  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_nx.jpg'
+03:10.907  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_py.jpg'
+03:14.244  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_ny.jpg'
+03:23.923  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_pz.jpg'
+03:28.410  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/05_nz.jpg'
+POINT 5 depth 6s pictures 33s
+03:29.531  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_d.exr'
+03:30.815  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_d.exr'
+03:31.913  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_d.exr'
+03:32.204  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_d.exr'
+03:33.259  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_d.exr'
+03:34.224  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_d.exr'
+03:38.548  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_px.jpg'
+03:43.522  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_nx.jpg'
+04:10.193  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_py.jpg'
+04:30.087  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_ny.jpg'
+04:59.837  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_pz.jpg'
+05:20.588  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/06_nz.jpg'
+POINT 6 depth 6s pictures 106s
+05:22.156  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_d.exr'
+05:24.382  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_d.exr'
+05:25.693  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_d.exr'
+05:26.196  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_d.exr'
+05:27.599  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_d.exr'
+05:28.745  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_d.exr'
+05:51.677  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_px.jpg'
+05:59.992  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_nx.jpg'
+06:25.279  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_py.jpg'
+06:45.541  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_ny.jpg'
+07:11.305  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_pz.jpg'
+07:33.161  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_falgun/07_nz.jpg'
+POINT 7 depth 8s pictures 124s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

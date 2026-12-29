@@ -1,0 +1,270 @@
+13:56 start plaza_morning 2048 32
+POINT 1 depth 4s pictures 78s
+POINT 2 depth 7s pictures 177s
+POINT 3 depth 5s pictures 86s
+POINT 4 depth 3s pictures 51s
+POINT 5 depth 3s pictures 51s
+POINT 6 depth 3s pictures 52s
+POINT 7 depth 3s pictures 49s
+POINT 8 depth 3s pictures 53s
+14:32 end plaza_morning 2048 32
+14:32 start plaza_falgun 1536 24 --only 1,2,3,4,5,6,7
+POINT 1 depth 7s pictures 40s
+POINT 2 depth 5s pictures 34s
+POINT 3 depth 5s pictures 35s
+POINT 4 depth 6s pictures 34s
+POINT 5 depth 6s pictures 33s
+POINT 6 depth 6s pictures 106s
+POINT 7 depth 8s pictures 124s
+14:40 end plaza_falgun 1536 24 --only 1,2,3,4,5,6,7
+14:40 start corridor 1536 24
+POINT 1 depth 6s pictures 153s
+POINT 2 depth 5s pictures 145s
+POINT 3 depth 3s pictures 146s
+POINT 4 depth 4s pictures 47s
+POINT 5 depth 2s pictures 55s
+POINT 6 depth 2s pictures 38s
+POINT 7 depth 2s pictures 37s
+POINT 8 depth 2s pictures 33s
+POINT 9 depth 2s pictures 35s
+POINT 10 depth 2s pictures 36s
+POINT 11 depth 2s pictures 33s
+POINT 12 depth 2s pictures 37s
+POINT 13 depth 2s pictures 37s
+POINT 14 depth 3s pictures 39s
+POINT 15 depth 2s pictures 43s
+POINT 16 depth 2s pictures 35s
+14:56 end corridor 1536 24
+14:56 start plaza_evening 1536 24
+POINT 1 depth 4s pictures 49s
+POINT 2 depth 4s pictures 38s
+POINT 3 depth 3s pictures 38s
+POINT 4 depth 4s pictures 38s
+POINT 5 depth 3s pictures 45s
+POINT 6 depth 4s pictures 49s
+POINT 7 depth 4s pictures 49s
+POINT 8 depth 4s pictures 50s
+POINT 9 depth 4s pictures 50s
+POINT 10 depth 4s pictures 51s
+POINT 11 depth 4s pictures 51s
+POINT 12 depth 4s pictures 51s
+POINT 13 depth 4s pictures 51s
+POINT 14 depth 4s pictures 55s
+15:08 end plaza_evening 1536 24
+15:08 start classroom 1536 32 --engine CYCLES
+rmdir: /Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/.turn_big: No such file or directory
+15:56 start audi 1536 24
+POINT 1 depth 4s pictures 83s
+POINT 2 depth 3s pictures 125s
+POINT 3 depth 5s pictures 143s
+POINT 4 depth 4s pictures 157s
+POINT 5 depth 4s pictures 156s
+POINT 6 depth 4s pictures 163s
+POINT 7 depth 4s pictures 163s
+POINT 8 depth 4s pictures 169s
+POINT 9 depth 4s pictures 161s
+POINT 10 depth 4s pictures 154s
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4156 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4147 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4162 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4153 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4162 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4153 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4160 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4151 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4157 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4148 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4159 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4150 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4160 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4151 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4159 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4150 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4163 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4154 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4158 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4149 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4158 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4149 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4157 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4148 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4162 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4153 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4159 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4150 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4158 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4149 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4158 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4149 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4165 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4156 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4157 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4148 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4163 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4154 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4158 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4149 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4159 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4150 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4161 / 26:17.640  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/audi/11_nx.jpg'
+POINT 11 depth 4s pictures 157s
+POINT 12 depth 4s pictures 130s
+POINT 13 depth 4s pictures 169s
+POINT 14 depth 5s pictures 137s
+POINT 15 depth 4s pictures 137s
+POINT 16 depth 4s pictures 140s
+POINT 17 depth 4s pictures 140s
+POINT 18 depth 5s pictures 149s
+POINT 19 depth 4s pictures 142s
+POINT 20 depth 4s pictures 135s
+POINT 21 depth 3s pictures 135s
+POINT 22 depth 5s pictures 161s
+POINT 23 depth 7s pictures 114s
+POINT 24 depth 5s pictures 81s
+POINT 25 depth 4s pictures 107s
+POINT 26 depth 4s pictures 78s
+POINT 27 depth 3s pictures 116s
+POINT 28 depth 3s pictures 208s
+POINT 29 depth 3s pictures 118s
+POINT 30 depth 3s pictures 150s
+POINT 31 depth 4s pictures 161s
+POINT 32 depth 4s pictures 164s
+POINT 33 depth 4s pictures 292s
+POINT 34 depth 4s pictures 205s
+POINT 35 depth 4s pictures 264s
+Error: Shadow buffer full, may result in missing shadows and lower performance. (4152 / 4096)
+17:26 end audi 1536 24
+17:26 start classroom 1536 32 --engine CYCLES
+POINT 1 depth 0s pictures 0s
+POINT 2 depth 0s pictures 0s
+POINT 3 depth 0s pictures 0s
+POINT 4 depth 0s pictures 0s
+POINT 5 depth 0s pictures 0s
+POINT 6 depth 0s pictures 0s
+POINT 7 depth 0s pictures 343s
+POINT 8 depth 6s pictures 332s
+POINT 9 depth 6s pictures 325s
+POINT 10 depth 6s pictures 350s
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2138 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2208 / 2048)
+17:48 end classroom 1536 32 --engine CYCLES
+17:48 start plaza_boishakh 1536 24 --only 7,8,9,10,11,12,13,14
+POINT 7 depth 6s pictures 226s
+POINT 8 depth 9s pictures 218s
+POINT 9 depth 34s pictures 218s
+POINT 10 depth 6s pictures 395s
+POINT 11 depth 5s pictures 211s
+POINT 12 depth 6s pictures 281s
+POINT 13 depth 8s pictures 419s
+POINT 14 depth 6s pictures 232s
+18:27 end plaza_boishakh 1536 24 --only 7,8,9,10,11,12,13,14
+18:27 start bridge 1536 24
+POINT 1 depth 4s pictures 24s
+POINT 2 depth 3s pictures 23s
+POINT 3 depth 4s pictures 21s
+POINT 4 depth 4s pictures 20s
+POINT 5 depth 3s pictures 21s
+POINT 6 depth 3s pictures 20s
+POINT 7 depth 3s pictures 21s
+POINT 8 depth 3s pictures 20s
+POINT 9 depth 3s pictures 19s
+POINT 10 depth 3s pictures 20s
+POINT 11 depth 3s pictures 21s
+POINT 12 depth 3s pictures 23s
+POINT 13 depth 3s pictures 27s
+18:32 end bridge 1536 24
+18:32 start canteen 1536 24
+POINT 1 depth 3s pictures 45s
+POINT 2 depth 3s pictures 41s
+POINT 3 depth 3s pictures 39s
+POINT 4 depth 3s pictures 38s
+POINT 5 depth 3s pictures 38s
+POINT 6 depth 3s pictures 35s
+POINT 7 depth 3s pictures 36s
+POINT 8 depth 3s pictures 36s
+POINT 9 depth 3s pictures 37s
+POINT 10 depth 2s pictures 35s
+POINT 11 depth 2s pictures 34s
+POINT 12 depth 2s pictures 35s
+POINT 13 depth 2s pictures 33s
+POINT 14 depth 2s pictures 32s
+POINT 15 depth 3s pictures 37s
+POINT 16 depth 3s pictures 42s
+POINT 17 depth 2s pictures 37s
+POINT 18 depth 2s pictures 39s
+POINT 19 depth 2s pictures 41s
+POINT 20 depth 2s pictures 44s
+18:46 end canteen 1536 24
+18:46 start plaza_rain 1536 32 --engine CYCLES --only 14,15,16,17,18,19,20,21
+POINT 14 depth 7s pictures 386s
+POINT 15 depth 19s pictures 715s
+POINT 16 depth 9s pictures 544s
+POINT 17 depth 15s pictures 571s
+POINT 18 depth 13s pictures 866s
+POINT 19 depth 17s pictures 446s
+POINT 20 depth 9s pictures 520s
+POINT 21 depth 10s pictures 498s
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2175 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2447 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2328 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2241 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2436 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2300 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2097 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2306 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2474 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2283 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2229 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2366 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2422 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2263 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2377 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2356 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2377 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2261 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2463 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2402 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2363 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2195 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2559 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2410 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2346 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2122 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2571 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2417 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2318 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2094 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2558 / 2048)
+20:03 end plaza_rain 1536 32 --engine CYCLES --only 14,15,16,17,18,19,20,21
+20:03 start plaza_company 1536 24 --only 8,9,10,11,12,13,14
+POINT 8 depth 5s pictures 46s
+POINT 9 depth 6s pictures 82s
+POINT 10 depth 5s pictures 40s
+POINT 11 depth 5s pictures 45s
+POINT 12 depth 5s pictures 51s
+POINT 13 depth 6s pictures 55s
+POINT 14 depth 6s pictures 62s
+20:17 end plaza_company 1536 24 --only 8,9,10,11,12,13,14
+20:17 start gallery 1536 32 --engine CYCLES
+POINT 1 depth 2s pictures 366s
+POINT 2 depth 5s pictures 8864s
+POINT 3 depth 5s pictures 375s
+POINT 4 depth 5s pictures 359s
+POINT 5 depth 5s pictures 348s
+POINT 6 depth 4s pictures 387s
+POINT 7 depth 4s pictures 334s
+POINT 8 depth 6s pictures 318s
+POINT 9 depth 3s pictures 301s
+POINT 10 depth 4s pictures 281s
+POINT 11 depth 4s pictures 258s
+POINT 12 depth 4s pictures 297s
+POINT 13 depth 7s pictures 333s
+POINT 14 depth 6s pictures 273s
+POINT 15 depth 5s pictures 317s
+POINT 16 depth 4s pictures 329s
+POINT 17 depth 4s pictures 285s
+POINT 18 depth 4s pictures 342s
+POINT 19 depth 5s pictures 319s
+POINT 20 depth 7s pictures 310s
+POINT 21 depth 7s pictures 337s
+00:34 end gallery 1536 32 --engine CYCLES

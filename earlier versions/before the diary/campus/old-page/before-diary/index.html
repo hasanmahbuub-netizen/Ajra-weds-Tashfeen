@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#2a1613">
+<title>Ajra & Tashfeen</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="page.css"><link rel="preload" as="image" href="photos/banner.jpg">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head>
+<body>
+<header id="top">
+  <button id="places-open" popovertarget="places">Places</button>
+  <button id="sound" aria-pressed="false">Sound off</button>
+</header>
+<nav id="places" popover aria-label="Places"></nav>
+
+<main>
+<section class="scene" id="opening" data-scene="open" data-travel="70">
+  <div class="stage"><canvas aria-label="The picture hangs over the plaza of the campus, between the clubs' booths" role="img"></canvas>
+    <div class="cloak"></div><img class="hang" src="photos/banner.jpg" width="2400" height="1367" alt="Tashfeen and Ajra"><div class="shade"></div>
+    <div class="names"><h1><span class="sr">Ajra and Tashfeen</span><span aria-hidden="true">Ajra</span> <svg class="and" viewBox="0 0 100 124" aria-hidden="true"></svg> <span aria-hidden="true">Tashfeen</span></h1><p class="go">Scroll</p></div>
+  </div>
+</section>
+
+<section class="place" id="morning" data-shot="mist" data-air="morning" data-label="A notice board on the campus in the morning mist">
+  <h2>First morning</h2>
+  <p>Winter light on the steps.</p>
+</section>
+<section class="place" id="classroom" data-shot="room" data-air="room" data-label="The classroom by the window, a notebook lying open on one of the chairs" data-way="50,60">
+  <h2>Classroom</h2>
+  <p>The window seat was taken.</p>
+  <button class="pill" id="book">Open the notebook</button>
+</section>
+<section class="place" id="falgun" data-shot="gate" data-air="falgun" data-label="The plaza in Falgun, with a gate, booths and paper kites" data-hold="pegs">
+  <h2>Falgun</h2>
+  <p>Orange, red, and flowers in their hair.</p>
+</section>
+<section class="place" id="boishakh" data-shot="alpana" data-air="boishakh" data-label="The painted floor of the plaza at Boishakh" data-hold="pegs">
+  <h2>Boishakh</h2>
+  <p>Nearly everyone in red.</p>
+</section>
+<section class="place" id="rain" data-shot="rain" data-air="rain" data-label="The plaza in the rain" data-hold="pegs">
+  <h2>Rain</h2>
+  <p>A table by the window.</p>
+</section>
+<section class="place" id="canteen" data-shot="table" data-air="canteen" data-label="A canteen table from above, with tea and singara">
+  <h2>Canteen</h2>
+  <p>Tea first.</p>
+</section>
+<section class="place" id="fair" data-shot="booth" data-air="fair" data-label="Inside a club booth, with paper flags">
+  <h2>Club fair</h2>
+  <p>A booth on every side.</p>
+</section>
+<section class="place" id="audi" data-shot="hallseat" data-air="audi" data-label="The hall. Two people sit in front of the screen" data-stay="60">
+  <h2>AUDI 801</h2>
+  <p>Two seats are taken. The film is short.</p>
+  <div class="dim"></div><video id="film" src="film/film.mp4" playsinline muted preload="metadata" aria-label="A short film: two people follow the two ends of a red thread"></video>
+  <div class="film-buttons"><button class="pill" id="play">Play</button><button class="pill" id="loud">Sound on</button></div>
+</section>
+<section class="place" id="hallway" data-shot="hall" data-air="hallway" data-label="The notice board in the hallway, full of pictures" data-long="80">
+  <h2>Hallway</h2>
+  <p>Everybody is here.</p>
+</section>
+<section class="place" id="bridge" data-shot="bridge" data-air="twilight" data-label="The bridge between the buildings at twilight" data-hold="pegs">
+  <h2>Bridge</h2>
+  <p>From one building to the other.</p>
+</section>
+<section class="place" id="evening" data-shot="lights" data-air="evening" data-label="Lights and cloth over the plaza at night" data-hold="pegs">
+  <h2>Last evening</h2>
+  <p>Lights over the steps.</p>
+</section>
+
+<section class="scene" id="end" data-scene="last" data-label="The steps in the evening under lights. The red string ends at the red bag" data-travel="95">
+  <div class="shade"></div><div class="names"><h2><span class="sr">Ajra and Tashfeen</span><span aria-hidden="true">Ajra</span> <svg class="and" viewBox="0 0 100 124" aria-hidden="true"></svg> <span aria-hidden="true">Tashfeen</span></h2></div>
+</section>
+</main>
+
+<dialog id="hold" aria-label="A picture"><img alt=""><button id="prev" aria-label="Picture before"></button><button id="next" aria-label="Next picture"></button><button id="close" class="pill">Put it back</button></dialog>
+<script type="module" src="page.js"></script>
+</body></html>

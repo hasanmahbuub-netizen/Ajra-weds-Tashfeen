@@ -1,0 +1,59 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 1 depth 0s pictures 0s
+POINT 2 depth 0s pictures 0s
+POINT 3 depth 0s pictures 0s
+POINT 4 depth 0s pictures 0s
+POINT 5 depth 0s pictures 0s
+POINT 6 depth 0s pictures 0s
+03:53.444  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/07_ny.jpg'
+04:43.458  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/07_pz.jpg'
+05:44.618  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/07_nz.jpg'
+POINT 7 depth 0s pictures 343s
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+05:49.114  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_d.exr'
+05:49.453  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_d.exr'
+05:49.836  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_d.exr'
+05:50.178  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_d.exr'
+05:50.608  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_d.exr'
+05:51.022  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_d.exr'
+06:19.882  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_px.jpg'
+07:12.785  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_nx.jpg'
+08:17.214  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_py.jpg'
+09:18.515  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_ny.jpg'
+10:24.572  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_pz.jpg'
+11:23.160  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/08_nz.jpg'
+POINT 8 depth 6s pictures 332s
+11:25.857  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_d.exr'
+11:26.770  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_d.exr'
+11:27.325  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_d.exr'
+11:27.725  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_d.exr'
+11:28.167  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_d.exr'
+11:28.674  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_d.exr'
+12:07.675  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_px.jpg'
+12:57.097  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_nx.jpg'
+13:51.775  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_py.jpg'
+15:10.251  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_ny.jpg'
+16:04.737  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_pz.jpg'
+16:53.632  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/09_nz.jpg'
+POINT 9 depth 6s pictures 325s
+16:56.580  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_d.exr'
+16:57.467  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_d.exr'
+16:58.080  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_d.exr'
+16:58.458  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_d.exr'
+16:58.916  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_d.exr'
+16:59.364  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_d.exr'
+17:32.624  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_px.jpg'
+18:22.279  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_nx.jpg'
+19:34.798  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_py.jpg'
+20:42.422  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_ny.jpg'
+21:51.971  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_pz.jpg'
+22:49.673  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/classroom/10_nz.jpg'
+POINT 10 depth 6s pictures 350s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2138 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2208 / 2048)
+
+Blender quit

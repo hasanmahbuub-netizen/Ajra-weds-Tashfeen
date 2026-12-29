@@ -1,0 +1,14 @@
+POINT 1 depth 46s
+POINT 2 depth 60s
+POINT 3 depth 54s
+POINT 4 depth 69s
+POINT 5 depth 63s
+POINT 6 depth 87s
+POINT 1 depth 0s pictures 43s
+POINT 2 depth 0s pictures 42s
+POINT 3 depth 0s pictures 51s
+POINT 4 depth 0s pictures 47s
+POINT 5 depth 0s pictures 45s
+POINT 6 depth 0s pictures 51s
+POINT 7 depth 0s pictures 54s
+POINT 8 depth 0s pictures 61s

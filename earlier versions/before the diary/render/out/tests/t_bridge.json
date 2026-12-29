@@ -1,0 +1,1 @@
+{"set": "bridge", "shot": "bridge", "exposure": 0.6, "prep": ["lighting('-','-','Hazy',('gold',1.1,.9),.6)"], "points": [[0, -11, 1.6], [0, 0, 1.6]]}

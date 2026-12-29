@@ -1,0 +1,15 @@
+<string>:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:114: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:11.379  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain_lookc/05_px.jpg'
+00:13.632  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain_lookc/05_nx.jpg'
+00:16.129  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain_lookc/05_py.jpg'
+00:18.536  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain_lookc/05_ny.jpg'
+00:21.156  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain_lookc/05_pz.jpg'
+00:23.622  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain_lookc/05_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 5 depth 0s pictures 21s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

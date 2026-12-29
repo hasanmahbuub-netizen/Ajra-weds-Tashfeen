@@ -1,0 +1,16 @@
+<string>:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:04.545  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_depthtest/02_d.exr'
+00:05.420  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_depthtest/02_d.exr'
+00:06.198  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_depthtest/02_d.exr'
+00:06.547  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_depthtest/02_d.exr'
+00:07.283  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_depthtest/02_d.exr'
+00:07.860  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_depthtest/02_d.exr'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 2 depth 5s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

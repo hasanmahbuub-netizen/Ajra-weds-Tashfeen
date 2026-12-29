@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#2a1613">
+<title>Ajra & Tashfeen</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="diary.css" data-diary><link rel="preload" as="image" href="film/desk-first.jpg">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head>
+<body>
+<section id="opening" aria-label="Ajra sits by the classroom window with a red diary">
+  <div class="look"><img src="film/desk-first.jpg" alt=""><video src="film/opening.mp4" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="words"><h1>Ajra <i>&amp;</i> Tashfeen</h1><button class="quill" id="begin">Open the diary</button></div>
+</section>
+<section id="ending" aria-label="The diary is closed" hidden>
+  <div class="look"><img class="open" src="film/desk-last.jpg" alt=""><video src="film/closing.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video><img class="shut" src="film/shut.jpg" alt=""></div>
+  <div class="words"><h2>Ajra <i>&amp;</i> Tashfeen</h2><button class="quill" id="again">Open it again</button></div>
+</section>
+<button class="leave" hidden>Back to the page</button>
+<div id="ways"><button id="pause" hidden>Pause</button><button id="sound" aria-pressed="false">Sound off</button></div>
+<script type="module" src="site.js"></script>
+</body></html>

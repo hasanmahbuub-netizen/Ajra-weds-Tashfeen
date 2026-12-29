@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<link rel="icon" href="icon.svg"><title>Ajra & Tashfeen</title><link rel="stylesheet" href="style.css"><link rel="preload" as="image" href="photos/banner.jpg">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head>
+<body>
+<canvas id="eye" aria-label="The campus. Scroll to walk, drag to look around, press a picture to hold it."></canvas>
+<div id="first" aria-hidden="true"></div>
+<header id="title"><h1>Ajra <i>&amp;</i> Tashfeen</h1><p id="hint">Scroll to walk in</p><button id="again">Walk again</button></header>
+<div id="hold"><button id="prev" aria-label="Picture before"></button><button id="next" aria-label="Next picture"></button><button id="close">Put it back</button></div>
+<nav aria-label="Places"><div id="places"></div><button id="now" aria-expanded="false" aria-controls="places">Places</button></nav>
+<button id="open">Open the notebook</button>
+<button id="sound" aria-pressed="false">Music off</button>
+<script type="module" src="main.js"></script></body></html>

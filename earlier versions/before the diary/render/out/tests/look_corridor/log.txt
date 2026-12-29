@@ -1,0 +1,20 @@
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:05.873  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/03_px.jpg'
+00:08.387  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/03_nx.jpg'
+00:10.137  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/03_py.jpg'
+00:11.591  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/03_ny.jpg'
+00:12.865  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/03_pz.jpg'
+00:15.518  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/03_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 3 depth 0s pictures 12s
+00:17.252  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/08_px.jpg'
+00:19.490  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/08_nx.jpg'
+00:21.098  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/08_py.jpg'
+00:22.343  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/08_ny.jpg'
+00:24.132  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/08_pz.jpg'
+00:26.377  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/tests/look_corridor/08_nz.jpg'
+POINT 8 depth 0s pictures 11s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

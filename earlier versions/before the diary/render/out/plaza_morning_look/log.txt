@@ -1,0 +1,21 @@
+<string>:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:10.068  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/01_px.jpg'
+00:13.179  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/01_nx.jpg'
+00:16.358  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/01_py.jpg'
+00:18.505  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/01_ny.jpg'
+00:21.668  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/01_pz.jpg'
+00:24.852  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/01_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 1 depth 0s pictures 19s
+00:33.236  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/08_px.jpg'
+00:38.302  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/08_nx.jpg'
+00:43.885  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/08_py.jpg'
+00:47.805  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/08_ny.jpg'
+00:51.494  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/08_pz.jpg'
+00:55.402  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_morning_look/08_nz.jpg'
+POINT 8 depth 0s pictures 31s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

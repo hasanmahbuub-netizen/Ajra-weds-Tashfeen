@@ -1,0 +1,145 @@
+<string>:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:114: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:04.655  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_d.exr'
+00:05.517  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_d.exr'
+00:06.027  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_d.exr'
+00:06.658  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_d.exr'
+00:07.641  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_d.exr'
+00:08.730  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_d.exr'
+01:07.884  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_px.jpg'
+02:09.906  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_nx.jpg'
+03:06.403  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_py.jpg'
+04:00.992  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_ny.jpg'
+05:03.349  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_pz.jpg'
+06:34.288  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/14_nz.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+POINT 14 depth 7s pictures 386s
+06:43.149  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_d.exr'
+06:45.559  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_d.exr'
+06:47.823  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_d.exr'
+06:49.460  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_d.exr'
+06:51.228  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_d.exr'
+06:52.880  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_d.exr'
+13:04.990  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_px.jpg'
+13:49.802  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_nx.jpg'
+14:48.260  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_py.jpg'
+16:41.507  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_ny.jpg'
+17:44.880  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_pz.jpg'
+18:47.877  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/15_nz.jpg'
+POINT 15 depth 19s pictures 715s
+18:51.618  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_d.exr'
+18:53.085  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_d.exr'
+18:53.915  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_d.exr'
+18:54.941  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_d.exr'
+18:55.990  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_d.exr'
+18:57.120  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_d.exr'
+19:53.186  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_px.jpg'
+21:08.140  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_nx.jpg'
+22:12.172  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_py.jpg'
+24:10.344  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_ny.jpg'
+26:01.170  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_pz.jpg'
+28:01.741  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/16_nz.jpg'
+POINT 16 depth 9s pictures 544s
+28:07.057  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_d.exr'
+28:09.219  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_d.exr'
+28:10.790  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_d.exr'
+28:12.739  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_d.exr'
+28:14.352  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_d.exr'
+28:16.107  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_d.exr'
+29:41.019  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_px.jpg'
+31:32.681  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_nx.jpg'
+32:56.405  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_py.jpg'
+34:11.325  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_ny.jpg'
+35:54.294  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_pz.jpg'
+37:47.756  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/17_nz.jpg'
+POINT 17 depth 15s pictures 571s
+37:53.578  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_d.exr'
+37:55.995  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_d.exr'
+37:57.203  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_d.exr'
+37:58.354  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_d.exr'
+37:59.629  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_d.exr'
+38:00.983  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_d.exr'
+39:41.644  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_px.jpg'
+41:59.574  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_nx.jpg'
+44:35.608  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_py.jpg'
+47:02.642  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_ny.jpg'
+50:15.803  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_pz.jpg'
+52:26.951  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/18_nz.jpg'
+POINT 18 depth 13s pictures 866s
+52:36.172  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_d.exr'
+52:38.485  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_d.exr'
+52:39.885  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_d.exr'
+52:41.176  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_d.exr'
+52:42.431  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_d.exr'
+52:43.916  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_d.exr'
+55:06.226  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_px.jpg'
+56:39.350  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_nx.jpg'
+57:28.238  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_py.jpg'
+58:24.549  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_ny.jpg'
+59:13.455  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_pz.jpg'
+01:00:10.672  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/19_nz.jpg'
+POINT 19 depth 17s pictures 446s
+01:00:14.475  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_d.exr'
+01:00:15.809  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_d.exr'
+01:00:16.623  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_d.exr'
+01:00:17.589  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_d.exr'
+01:00:18.678  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_d.exr'
+01:00:19.683  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_d.exr'
+01:01:14.667  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_px.jpg'
+01:02:16.719  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_nx.jpg'
+01:03:00.969  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_py.jpg'
+01:03:58.578  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_ny.jpg'
+01:05:12.039  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_pz.jpg'
+01:08:59.640  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/20_nz.jpg'
+POINT 20 depth 9s pictures 520s
+01:09:03.648  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_d.exr'
+01:09:05.171  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_d.exr'
+01:09:05.846  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_d.exr'
+01:09:06.995  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_d.exr'
+01:09:08.132  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_d.exr'
+01:09:09.234  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_d.exr'
+01:10:03.905  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_px.jpg'
+01:11:12.609  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_nx.jpg'
+01:13:02.218  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_py.jpg'
+01:14:05.572  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_ny.jpg'
+01:15:22.022  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_pz.jpg'
+01:17:27.880  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/plaza_rain/21_nz.jpg'
+POINT 21 depth 10s pictures 498s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2175 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2447 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2328 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2241 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2436 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2300 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2097 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2306 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2474 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2283 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2229 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2366 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2422 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2263 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2377 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2356 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2377 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2261 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2463 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2402 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2363 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2195 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2559 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2410 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2346 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2122 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2571 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2417 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2318 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2094 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (2558 / 2048)
+
+Blender quit

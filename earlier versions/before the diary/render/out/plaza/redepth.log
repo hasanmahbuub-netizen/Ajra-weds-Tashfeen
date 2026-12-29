@@ -1,0 +1,263 @@
+<string>:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+BOOTH BOOTH_1 [-6.46, -11.81, -0.64, -3.55, -8.53, 2.81]
+BOOTH BOOTH_2 [-6.46, -15.4, -0.64, -3.48, -12.23, 2.81]
+BOOTH BOOTH_3 [-6.46, -19.02, -0.64, -3.55, -15.68, 2.81]
+BOOTH BOOTH_4 [-6.46, -22.62, -0.64, -3.52, -19.43, 2.81]
+BOOTH BOOTH_5 [-6.46, -26.21, -0.64, -3.48, -22.94, 2.81]
+BOOTH BOOTH_6 [3.01, -15.21, -0.64, 6.06, -11.84, 2.81]
+BOOTH BOOTH_7 [3.14, -18.78, -0.64, 6.06, -15.41, 2.81]
+BOOTH BOOTH_8 [3.14, -22.34, -0.64, 6.06, -19.05, 2.81]
+BOOTH BOOTH_9 [3.11, -25.96, -0.64, 6.06, -22.56, 2.81]
+film:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/pano.py:92: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  DIST = bpy.data.materials.new('distance'); DIST.use_nodes = True; nt = DIST.node_tree; nt.nodes.clear()
+00:05.231  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/01_d.exr'
+00:07.259  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/01_d.exr'
+00:08.708  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/01_d.exr'
+00:09.322  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/01_d.exr'
+00:10.795  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/01_d.exr'
+00:12.318  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/01_d.exr'
+POINT 1 depth 10s
+00:13.747  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/02_d.exr'
+00:15.309  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/02_d.exr'
+00:16.854  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/02_d.exr'
+00:17.564  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/02_d.exr'
+00:18.658  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/02_d.exr'
+00:19.460  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/02_d.exr'
+POINT 2 depth 7s
+00:20.601  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/03_d.exr'
+00:21.621  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/03_d.exr'
+00:22.326  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/03_d.exr'
+00:22.625  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/03_d.exr'
+00:23.611  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/03_d.exr'
+00:24.464  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/03_d.exr'
+POINT 3 depth 5s
+00:25.625  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/04_d.exr'
+00:26.578  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/04_d.exr'
+00:27.305  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/04_d.exr'
+00:27.607  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/04_d.exr'
+00:28.710  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/04_d.exr'
+00:29.761  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/04_d.exr'
+POINT 4 depth 5s
+00:31.932  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/05_d.exr'
+00:34.173  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/05_d.exr'
+00:35.779  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/05_d.exr'
+00:36.303  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/05_d.exr'
+00:38.092  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/05_d.exr'
+00:39.295  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/05_d.exr'
+POINT 5 depth 10s
+00:40.986  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/06_d.exr'
+00:43.515  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/06_d.exr'
+00:45.547  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/06_d.exr'
+00:46.178  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/06_d.exr'
+00:48.153  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/06_d.exr'
+00:49.371  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/06_d.exr'
+POINT 6 depth 10s
+00:50.662  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/07_d.exr'
+00:51.825  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/07_d.exr'
+00:52.739  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/07_d.exr'
+00:53.043  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/07_d.exr'
+00:54.028  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/07_d.exr'
+00:54.959  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/07_d.exr'
+POINT 7 depth 6s
+00:56.215  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/08_d.exr'
+00:57.463  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/08_d.exr'
+00:58.409  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/08_d.exr'
+00:58.735  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/08_d.exr'
+00:59.888  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/08_d.exr'
+01:00.995  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/08_d.exr'
+POINT 8 depth 6s
+01:02.846  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/09_d.exr'
+01:05.347  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/09_d.exr'
+01:07.279  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/09_d.exr'
+01:07.900  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/09_d.exr'
+01:09.954  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/09_d.exr'
+01:11.217  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/09_d.exr'
+POINT 9 depth 10s
+01:13.915  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/10_d.exr'
+01:16.669  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/10_d.exr'
+01:18.662  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/10_d.exr'
+01:19.357  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/10_d.exr'
+01:20.588  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/10_d.exr'
+01:21.531  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/10_d.exr'
+POINT 10 depth 10s
+01:22.885  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/11_d.exr'
+01:24.103  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/11_d.exr'
+01:25.021  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/11_d.exr'
+01:25.349  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/11_d.exr'
+01:26.328  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/11_d.exr'
+01:27.373  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/11_d.exr'
+POINT 11 depth 6s
+01:28.519  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/12_d.exr'
+01:29.612  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/12_d.exr'
+01:30.358  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/12_d.exr'
+01:30.642  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/12_d.exr'
+01:31.493  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/12_d.exr'
+01:32.884  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/12_d.exr'
+POINT 12 depth 6s
+01:35.201  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/13_d.exr'
+01:37.022  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/13_d.exr'
+01:38.336  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/13_d.exr'
+01:38.787  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/13_d.exr'
+01:40.218  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/13_d.exr'
+01:41.319  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/13_d.exr'
+POINT 13 depth 8s
+01:43.366  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/14_d.exr'
+01:45.111  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/14_d.exr'
+01:46.474  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/14_d.exr'
+01:46.790  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/14_d.exr'
+01:47.620  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/14_d.exr'
+01:48.446  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/14_d.exr'
+POINT 14 depth 7s
+01:49.517  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/15_d.exr'
+01:50.474  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/15_d.exr'
+01:51.332  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/15_d.exr'
+01:51.591  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/15_d.exr'
+01:52.528  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/15_d.exr'
+01:53.498  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/15_d.exr'
+POINT 15 depth 5s
+01:54.508  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/16_d.exr'
+01:55.394  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/16_d.exr'
+01:56.210  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/16_d.exr'
+01:56.462  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/16_d.exr'
+01:57.284  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/16_d.exr'
+01:58.249  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/16_d.exr'
+POINT 16 depth 5s
+01:59.765  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/17_d.exr'
+02:01.528  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/17_d.exr'
+02:03.003  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/17_d.exr'
+02:03.493  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/17_d.exr'
+02:05.104  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/17_d.exr'
+02:06.371  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/17_d.exr'
+POINT 17 depth 8s
+02:08.161  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/18_d.exr'
+02:09.565  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/18_d.exr'
+02:11.541  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/18_d.exr'
+02:13.410  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/18_d.exr'
+02:14.909  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/18_d.exr'
+02:15.801  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/18_d.exr'
+POINT 18 depth 9s
+02:16.907  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/19_d.exr'
+02:18.065  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/19_d.exr'
+02:19.018  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/19_d.exr'
+02:19.415  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/19_d.exr'
+02:20.402  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/19_d.exr'
+02:21.262  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/19_d.exr'
+POINT 19 depth 5s
+02:22.553  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/20_d.exr'
+02:23.444  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/20_d.exr'
+02:24.261  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/20_d.exr'
+02:24.597  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/20_d.exr'
+02:25.520  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/20_d.exr'
+02:26.491  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/20_d.exr'
+POINT 20 depth 5s
+02:28.625  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/21_d.exr'
+02:30.042  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/21_d.exr'
+02:31.436  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/21_d.exr'
+02:31.998  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/21_d.exr'
+02:33.759  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/21_d.exr'
+02:34.897  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/21_d.exr'
+POINT 21 depth 8s
+02:36.735  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/22_d.exr'
+02:37.891  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/22_d.exr'
+02:38.926  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/22_d.exr'
+02:39.724  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/22_d.exr'
+02:41.021  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/22_d.exr'
+02:42.093  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/22_d.exr'
+POINT 22 depth 7s
+02:43.671  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/23_d.exr'
+02:44.605  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/23_d.exr'
+02:45.350  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/23_d.exr'
+02:45.929  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/23_d.exr'
+02:46.757  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/23_d.exr'
+02:47.610  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/23_d.exr'
+POINT 23 depth 6s
+02:48.556  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/24_d.exr'
+02:49.350  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/24_d.exr'
+02:49.925  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/24_d.exr'
+02:50.401  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/24_d.exr'
+02:51.152  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/24_d.exr'
+02:51.910  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/24_d.exr'
+POINT 24 depth 4s
+02:52.806  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/25_d.exr'
+02:53.492  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/25_d.exr'
+02:54.107  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/25_d.exr'
+02:54.642  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/25_d.exr'
+02:55.432  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/25_d.exr'
+02:56.141  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/25_d.exr'
+POINT 25 depth 4s
+02:57.926  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/26_d.exr'
+02:59.369  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/26_d.exr'
+03:00.518  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/26_d.exr'
+03:01.539  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/26_d.exr'
+03:02.904  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/26_d.exr'
+03:04.028  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/26_d.exr'
+POINT 26 depth 8s
+03:05.860  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/27_d.exr'
+03:07.048  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/27_d.exr'
+03:08.227  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/27_d.exr'
+03:09.376  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/27_d.exr'
+03:10.907  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/27_d.exr'
+03:12.045  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/27_d.exr'
+POINT 27 depth 8s
+03:13.916  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/28_d.exr'
+03:15.514  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/28_d.exr'
+03:16.642  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/28_d.exr'
+03:17.517  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/28_d.exr'
+03:19.227  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/28_d.exr'
+03:20.011  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/28_d.exr'
+POINT 28 depth 8s
+03:20.976  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/29_d.exr'
+03:21.793  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/29_d.exr'
+03:22.427  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/29_d.exr'
+03:22.962  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/29_d.exr'
+03:23.771  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/29_d.exr'
+03:24.555  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/29_d.exr'
+POINT 29 depth 5s
+03:25.601  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/30_d.exr'
+03:26.404  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/30_d.exr'
+03:27.031  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/30_d.exr'
+03:27.608  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/30_d.exr'
+03:28.407  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/30_d.exr'
+03:29.262  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/30_d.exr'
+POINT 30 depth 5s
+03:30.305  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/31_d.exr'
+03:31.375  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/31_d.exr'
+03:33.388  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/31_d.exr'
+03:34.461  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/31_d.exr'
+03:35.918  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/31_d.exr'
+03:37.087  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/31_d.exr'
+POINT 31 depth 8s
+03:38.841  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/32_d.exr'
+03:40.675  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/32_d.exr'
+03:41.822  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/32_d.exr'
+03:42.674  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/32_d.exr'
+03:44.105  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/32_d.exr'
+03:45.269  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/32_d.exr'
+POINT 32 depth 8s
+03:46.869  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/33_d.exr'
+03:48.779  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/33_d.exr'
+03:49.465  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/33_d.exr'
+03:49.974  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/33_d.exr'
+03:50.801  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/33_d.exr'
+03:51.657  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/33_d.exr'
+POINT 33 depth 6s
+03:52.731  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/34_d.exr'
+03:53.816  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/34_d.exr'
+03:54.490  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/34_d.exr'
+03:54.906  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/34_d.exr'
+03:55.637  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/34_d.exr'
+03:56.499  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/34_d.exr'
+POINT 34 depth 5s
+03:57.705  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/35_d.exr'
+03:58.800  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/35_d.exr'
+03:59.445  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/35_d.exr'
+03:59.811  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/35_d.exr'
+04:00.609  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/35_d.exr'
+04:02.106  render           | Saved: '/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/render/out/redepth_plaza/35_d.exr'
+POINT 35 depth 6s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

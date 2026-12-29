@@ -1,0 +1,12 @@
+import re
+s=open('tex.py').read()
+s=s.replace("save(f'tex/{name}_n.png')","save(f'tex/{name}_n.jpg',quality=94,subsampling=0)")
+s=s.replace("wood('ply',['#C99A57','#AD7A3B'],1.2,61,6.,.34);wood('desk',['#B5783A','#8E5526'],1.6,65,8.,.36)","wood('ply',['#CDA66E','#B98D53'],1.2,61,6.,.36);wood('desk',['#AE7B49','#8B5C33'],1.6,65,8.,.36)").replace("(1-.28*pore*1.)","(1-.16*pore)").replace(".4*fib-.9*pore",".4*fib-.5*pore").replace("v=1+.012*f+.025*m;put","v=1+.010*f+.010*m;put")
+s=s.replace("if __name__=='__main__':","import sys\nif __name__=='__main__':\n    only=sys.argv[1:]\n    if only:\n        _p=put\n        def put(name,*a):\n            if name in only:_p(name,*a)")
+open('tex.py','w').write(s)
+l=open('lib.py').read();l=l.replace("_n.png","_n.jpg").replace("'#F6F1E6'),nrm=.7,grime=.10","'#FFFBF0'),nrm=.6,grime=.05").replace("'#EFEBE2'),nrm=.9,grime=.16","'#FAF7EF'),nrm=.8,grime=.09");open('lib.py','w').write(l)
+c=open('classroom.py').read()
+c=c.replace("t.location=(0,.238,.735);t.rotation_euler=(math.pi/2-.2","t.location=(0,.2385,.735);t.rotation_euler=(math.pi/2+.2")
+c=c.replace("(.02,-.475),(.075,-.455),(.105,-.40),(.095,-.32),(.05,-.275),(-.10,-.255)","(-.03,-.475),(.02,-.455),(.045,-.41),(.035,-.335),(.0,-.29),(-.10,-.265)")
+c=c.replace("ob.obj();lf=","wo=ob.obj();wo.visible_shadow=False;lf=").replace("sky(1.5);sun(LG,3.6,34,197,'#FFDDB0',1.5)","sky(1.7);sun(LG,6.5,36,200,'#FFD9A8',1.2);setup(.55)")
+open('classroom.py','w').write(c)

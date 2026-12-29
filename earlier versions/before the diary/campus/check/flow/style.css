@@ -1,0 +1,38 @@
+@font-face { font-family: "Young Serif"; src: url(node_modules/@fontsource/young-serif/files/young-serif-latin-400-normal.woff2) format("woff2"); font-display: block; }
+@font-face { font-family: "Instrument Sans"; src: url(node_modules/@fontsource/instrument-sans/files/instrument-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; }
+:root { --cream: #fff4e2; --in: 1; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; background: #2a1613; color: var(--cream); font: 500 15px/1.4 "Instrument Sans", system-ui, sans-serif; overscroll-behavior: none; }
+#eye { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: 0; }
+#eye:active { cursor: grabbing; }
+/* their picture is there before anything else has loaded */
+#first { position: fixed; inset: 0; background: url(photos/banner.jpg) center 35% / cover; transition: opacity .9s .15s; pointer-events: none; }
+.up #first { opacity: 0; }
+#title { position: fixed; left: clamp(20px, 5vw, 80px); right: 20px; bottom: clamp(84px, 13vh, 130px); pointer-events: none; opacity: var(--in); transform: translateY(calc((1 - var(--in)) * -40px)); text-shadow: 0 2px 34px rgb(40 8 8 / .65); }
+h1 { font: 400 clamp(54px, 11.5vw, 190px)/.9 "Young Serif", serif; letter-spacing: -.035em; }
+h1 i { font-style: normal; color: #ffc34d; }
+#hint { margin-top: 22px; font-size: 18px; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 12px; }
+button:focus-visible { outline: 2px solid #ffc34d; outline-offset: 2px; border-radius: 4px; }
+nav { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: grid; justify-items: center; text-shadow: 0 1px 12px rgb(0 0 0 / .7), 0 0 3px rgb(0 0 0 / .4); transition: opacity .5s; }
+#now::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 10px 3px 0; border: solid currentColor; border-width: 2px 0 0 2px; transform: rotate(45deg) translate(2px, 2px); transition: transform .3s; }
+.choosing #now::before { transform: rotate(225deg) translate(2px, 2px); }
+#places { display: grid; justify-items: center; overflow: hidden; visibility: hidden; opacity: 0; transform: translateY(14px); transition: opacity .35s, transform .45s cubic-bezier(.2, .8, .2, 1), visibility .35s; padding: 14px 34px; margin-bottom: 4px; max-height: 74vh; overflow-y: auto; background: rgb(36 14 14 / .78); border-radius: 18px; text-shadow: none; }
+.choosing #places { visibility: visible; opacity: 1; transform: none; }
+#places button { padding: 7px 14px; font-size: 17px; white-space: nowrap; } #places button:hover, #places button[aria-current] { color: #ffc34d; }
+#open { position: fixed; left: 50%; bottom: 17vh; transform: translate(-50%, 16px); padding: 14px 26px; border-radius: 99px; background: #b3202c; color: #fff4e2; font-size: 17px; opacity: 0; visibility: hidden; transition: opacity .5s, transform .6s cubic-bezier(.2, .8, .2, 1), visibility .5s; }
+.book #open { opacity: 1; visibility: visible; transform: translate(-50%, 0); } .holding #open, .reading #open, .choosing #open { opacity: 0; visibility: hidden; }
+.reading nav, .reading #sound { opacity: 0; pointer-events: none; }
+#sound { position: fixed; right: max(10px, env(safe-area-inset-right)); top: 10px; text-shadow: 0 1px 12px rgb(0 0 0 / .7); transition: opacity .5s; }
+#hold { position: fixed; inset: 0; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .5s, visibility .5s; }
+.holding #hold { opacity: 1; visibility: visible; } .holding nav, .holding #sound { opacity: 0; pointer-events: none; }
+#hold button { pointer-events: auto; }
+#close { position: absolute; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); text-shadow: 0 1px 10px rgb(0 0 0 / .6); }
+#prev, #next { position: absolute; top: 50%; width: 56px; height: 72px; margin-top: -36px; } #prev { left: 8px; } #next { right: 8px; transform: scaleX(-1); }
+#prev::before, #next::before { content: ""; position: absolute; inset: 24px 20px; border: solid var(--cream); border-width: 0 0 2.5px 2.5px; transform: rotate(45deg); width: 18px; height: 18px; }
+@media (max-width: 700px) { #title { bottom: 100px; } #prev, #next { display: none; } }
+
+#open { white-space: nowrap; }
+#now, #sound, #close { background: rgb(36 14 14 / .62); border-radius: 99px; padding: 12px 18px; text-shadow: none; }
+#places button { min-height: 44px; }
+@media (max-aspect-ratio: 4/5) { #first { background: linear-gradient(transparent 48%, #2a1613 66%), url(photos/banner.jpg) 56% 0 / auto 68% no-repeat #2a1613; } }

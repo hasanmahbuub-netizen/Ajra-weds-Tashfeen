@@ -1,0 +1,13 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0}</style><canvas id=c></canvas>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/"}}</script>
+<script type=module>
+import * as THREE from 'three';import{loadCampus,buildWorld,setMood,MOODS,U,V}from'./world.js';
+const r=new THREE.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true});r.outputColorSpace=THREE.LinearSRGBColorSpace;
+const lamps=await(await fetch('lamps.json')).json();const w=buildWorld(r,await loadCampus('campus.json',12e6,()=>{}),lamps,2048);
+const TL=new THREE.TextureLoader();
+window.shot=async(o)=>{r.setSize(o.w||960,o.h||540,false);const cam=new THREE.PerspectiveCamera(o.f||50,(o.w||960)/(o.h||540),.2,6000);
+cam.position.set(...o.p);if(o.up)cam.up.set(...o.up);cam.lookAt(...o.l);cam.updateMatrixWorld();cam.matrixWorldInverse.copy(cam.matrixWorld).invert();
+setMood(MOODS[o.m||'night'],MOODS[o.m2||o.m||'night'],o.k||0);if(o.sun)w.aimSun(V(...o.sun));U.uEye.value.copy(cam.position);w.halo.material.uniforms.uPx.value=(o.h||540);w.sky.position.copy(cam.position);
+U.uPOn.value=0;if(o.photo){const t=await TL.loadAsync(o.photo);const pc=new THREE.PerspectiveCamera(o.pf||o.f||50,cam.aspect,.5,900);pc.position.set(...(o.pp||o.p));pc.lookAt(...(o.pl||o.l));pc.updateMatrixWorld();const a=t.image.width/t.image.height;let fy=.86,fx=fy*a/cam.aspect;if(fx>.9){fy*=.9/fx;fx=.9}w.aimPhoto(pc,t,fx,fy);U.uPOn.value=1;U.uPClean.value=o.clean||0}
+Object.entries(o.u||{}).forEach(([k,v])=>U[k].value=v);r.render(w.scene,cam);return c.toDataURL('image/jpeg',.88)};window.ok=1;window.U=U;window.V=V;window.W=w;window.THREE=THREE
+</script>
