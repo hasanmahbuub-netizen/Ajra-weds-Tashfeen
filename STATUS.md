@@ -8,7 +8,7 @@ cd "/Users/Anik/My Space/Personal/Ajra weds Tashfeen /campus/site" && node serve
 Then http://localhost:4321. It may already be running, so try the address first. On this Mac only, nothing is published. `#7` after the address opens page 7 at once.
 
 ## What it is
-The painted Ajra opens her diary (video), and the picture blends into the real diary on the wooden desk. From there it leads by itself: a page rests, its ink drawing moves, and one falls into the picture until it fills the screen. One stays inside until one scrolls back, presses "Back to the diary", Escape or the browser's back button (phone: also swipe down or pinch); then the page turns. A hand takes over at any time; after nine quiet seconds it goes on. Pause stops the leading. With reduced motion it never leads. Page by page: `PLAN.md`.
+The painted Ajra opens her diary (video), and the picture blends into the real diary on the wooden desk. From there it leads by itself: a page rests, its ink drawing moves, and one falls into the picture until it fills the screen. One stays inside until one scrolls (any direction, about 100 px), presses "Back to the diary", Escape, Enter, Space or the browser's back button (phone: a swipe up or down, or a pinch; sideways looks around); then the page turns. A hand takes over at any time; after nine quiet seconds it goes on. Pause stops the leading. With reduced motion it never leads. Page by page: `PLAN.md`.
 
 ## Files in `campus/site`
 | What | Where |
